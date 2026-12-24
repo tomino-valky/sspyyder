@@ -1,0 +1,156 @@
+[
+{
+  "title": "Brain Signature Detects Profound Autism Risk in Toddlers as Young as 1",
+  "link": "https://neurosciencenews.com/brain-signature-autism-sleep-32514/",
+  "summary": "Profound autism is typically identified at age 8 or older, yet new research shows a distinct brain signature can emerge in toddlers ages 1 to 3. The study paired sleep fMRI responses to social speech with clinical and eye-tracking data to identify three distinct autism risk clusters.",
+  "published": "2026-12-21T20:28:56+00:00",
+  "source_feed": "Neuroscience News",
+  "feed_url": "https://neurosciencenews.com/feed/",
+  "category": "Autism, Featured, Neuroscience, ASD, brain development, brain research, developmental neuroscience, neurobiology, neurodevelopment, UCSD",
+  "scraped_at": "2026-12-24T13:04:19.676615+00:00",
+  "spider_name": "rss"
+},
+{
+  "title": "Longevity Gene APOE2 Protects Against Alzheimer’s",
+  "link": "https://neurosciencenews.com/apoe2-neuroprotection-alzheimers-32512/",
+  "summary": "People carrying two copies of APOE2 have a dramatically lower risk of Alzheimer's disease, and scientists now have a clearer molecular explanation. Their study reveals that APOE2 elevates the translation factor EIF4A1, rebalancing which proteins neurons build to trim excess synapses and quiet Alzheimer's-linked pathways.",
+  "published": "2026-12-21T19:34:22+00:00",
+  "source_feed": "Neuroscience News",
+  "feed_url": "https://neurosciencenews.com/feed/",
+  "category": "Featured, Genetics, Neurology, Neuroscience, Alzheimer's disease, ApoE2, ApoE4, brain research, Buck Institute, neurobiology",
+  "scraped_at": "2026-12-24T13:04:19.676850+00:00",
+  "spider_name": "rss"
+},
+{
+  "title": "Debunking Works, But Confirmation Bias Still Wins",
+  "link": "https://neurosciencenews.com/confirmation-bais-psychology-neuroscience-32511/",
+  "summary": "Explicitly labeling information as false does reduce how much people learn from it, yet confirmation bias still tilts the scales. Researchers show that people ignore debunked claims that contradict them far more easily than debunked claims that tell them they are right.",
+  "published": "2026-12-21T19:14:36+00:00",
+  "source_feed": "Neuroscience News",
+  "feed_url": "https://neurosciencenews.com/feed/",
+  "category": "Featured, Neuroscience, Psychology, brain research, confirmation bias, neurobiology, SfN",
+  "scraped_at": "2026-12-24T13:04:19.676941+00:00",
+  "spider_name": "rss"
+},
+{
+  "title": "Opposing Beliefs Can Trigger Surprisingly Similar Brain Activity",
+  "link": "https://neurosciencenews.com/opposing-beliefs-brain-activity-32510/",
+  "summary": "Two people who hold completely opposite beliefs may still share surprisingly similar patterns of brain activity. Researchers used fMRI to show that certain brain regions track the extremity and confidence of a belief rather than which side a person chooses.",
+  "published": "2026-12-21T18:52:12+00:00",
+  "source_feed": "Neuroscience News",
+  "feed_url": "https://neurosciencenews.com/feed/",
+  "category": "Featured, Neuroscience, Psychology, belief, brain mapping, brain research, neurobiology, SfN",
+  "scraped_at": "2026-12-24T13:04:19.677005+00:00",
+  "spider_name": "rss"
+},
+{
+  "title": "Frontal Brain Regions Retain Sharp Visual Detail",
+  "link": "https://neurosciencenews.com/frontal-brain-regions-v1-vision-32508/",
+  "summary": "Contrary to the idea that frontal brain areas only receive abstract summaries of what we see, researchers report roughly 10% of recorded frontal neurons respond with sharp, retinal-like visual detail sent directly from V1, echoing the skip connections used in modern AI networks.",
+  "published": "2026-12-19T18:56:27+00:00",
+  "source_feed": "Neuroscience News",
+  "feed_url": "https://neurosciencenews.com/feed/",
+  "category": "Featured, Neuroscience, Visual Neuroscience, brain research, Georgia Institute of Technology, neurobiology, prefrontal cortex, V1, vision, visual cortex, visual neuroscience, visual system",
+  "scraped_at": "2026-12-24T13:04:19.677065+00:00",
+  "spider_name": "rss"
+},
+{
+  "title": "Two Ideals Shape How Young Adults View the Ideal Male Body",
+  "link": "https://neurosciencenews.com/body-image-junxiu-attraction-32507/",
+  "summary": "Western-style muscularity isn't the only standard shaping how young adults judge male attractiveness. Researchers surveyed 80 Chinese university students across 45 appearance traits and identified two distinct ideals: the muscular ideal and the refined junxiu (俊秀) ideal.",
+  "published": "2026-12-19T18:19:27+00:00",
+  "source_feed": "Neuroscience News",
+  "feed_url": "https://neurosciencenews.com/feed/",
+  "category": "Featured, Neuroscience, Psychology, attraction, body image, brain research, junxiu, neurobiology, XJTLU",
+  "scraped_at": "2026-12-24T13:04:19.677122+00:00",
+  "spider_name": "rss"
+},
+{
+  "title": "Reversing Memory Protein Shape Restores Youthful Recall",
+  "link": "https://neurosciencenews.com/orb2-memory-aging-genetics-32507/",
+  "summary": "Not all amyloids harm the brain. Researchers used Cryo-EM to track seven near-atomic shapes of the functional amyloid Orb2 across fruit fly adulthood. As aging locks Orb2 into rigid, less effective forms, memory declines, yet boosting the chaperone Funes shifts the protein back to its youthful shape and restores long-term recall.",
+  "published": "2026-12-18T22:42:32+00:00",
+  "source_feed": "Neuroscience News",
+  "feed_url": "https://neurosciencenews.com/feed/",
+  "category": "Featured, Genetics, Neuroscience, Aging, brain research, cognitive decline, Memory, neurobiology, Orb2, University of Hong Kong",
+  "scraped_at": "2026-12-24T13:04:19.677181+00:00",
+  "spider_name": "rss"
+},
+{
+  "title": "Virtual Body Helps Brain Models Decode Motor Control",
+  "link": "https://neurosciencenews.com/virtual-body-motor-control-neurotech-32506/",
+  "summary": "Most computer models of the motor cortex train in isolation without ever moving a limb. The new open-source muSim framework pairs an artificial neural network with a physics-simulated monkey or mouse arm, accurately matching real neuron activity and predicting brand-new movement speeds where disembodied models fail.",
+  "published": "2026-12-18T22:14:00+00:00",
+  "source_feed": "Neuroscience News",
+  "feed_url": "https://neurosciencenews.com/feed/",
+  "category": "Featured, Neuroscience, AI, ANN, Artificial Intelligence, artificial neural networks, brain research, Deep Learning, Machine Learning, moto control, neurobiology, Neurotech, virtual body, Yale",
+  "scraped_at": "2026-12-24T13:04:19.677237+00:00",
+  "spider_name": "rss"
+},
+{
+  "title": "Live Concerts Link Performers and Audiences’ Brains",
+  "link": "https://neurosciencenews.com/brain-synch-musician-audience-32505/",
+  "summary": "Live concerts do more than synchronize musicians on stage or listeners in the seats. Using synchronized fNIRS during live chamber music performances, researchers found that performer-audience neural coupling bridges ensemble coordination and shared audience experience, even beyond acoustic features alone.",
+  "published": "2026-12-18T21:07:41+00:00",
+  "source_feed": "Neuroscience News",
+  "feed_url": "https://neurosciencenews.com/feed/",
+  "category": "Featured, Neuroscience, brain research, brain synchrony, music, musicians, neurobiology",
+  "scraped_at": "2026-12-24T13:04:19.677290+00:00",
+  "spider_name": "rss"
+},
+{
+  "title": "Working Memory Is a Whole-Brain Network",
+  "link": "https://neurosciencenews.com/working-memory-digital-twin-brain-32504/",
+  "summary": "Working memory may not live inside a single circuit in the prefrontal cortex after all. Researchers combined cortical receptor maps with a digital brain twin to show that NMDA receptors peak in sensory areas while short-term memory emerges from widespread whole-brain interactions.",
+  "published": "2026-12-18T20:48:20+00:00",
+  "source_feed": "Neuroscience News",
+  "feed_url": "https://neurosciencenews.com/feed/",
+  "category": "Featured, Neuroscience, brain research, Memory, neural networks, neurobiology, University of Amsterdam, working memory",
+  "scraped_at": "2026-12-24T13:04:19.677382+00:00",
+  "spider_name": "rss"
+},
+{
+  "title": "Red Brain Sensors Capture Multiple Neurotransmitters in Action at Once",
+  "link": "https://neurosciencenews.com/chemigenetics-sensor-glutamate-neurotransmission-32503/",
+  "summary": "Until now, crowded green biosensors forced scientists to image brain chemicals one at a time. Researchers unveil iHaloGluSnFR, bright red chemigenetic glutamate sensors that unlock simultaneous imaging of glutamate and dopamine during learning.",
+  "published": "2026-12-18T17:53:02+00:00",
+  "source_feed": "Neuroscience News",
+  "feed_url": "https://neurosciencenews.com/feed/",
+  "category": "Featured, Neuroscience, brain research, brain sensor, chemigenetics, glutamate, iHaloGluSnFR, Max Planck Florida Institute, neurobiology, Neurotech, neurotransmission",
+  "scraped_at": "2026-12-24T13:04:19.677443+00:00",
+  "spider_name": "rss"
+},
+{
+  "title": "Dog DNA Reveals Personality Genes Shared With Humans",
+  "link": "https://neurosciencenews.com/dog-genetics-personality-psychology-32502/",
+  "summary": "Can DNA predict personality? Researchers studied more than 1,000 dogs from Canine Companions and identified 46 genetic variations across nine DNA regions linked to confidence, sociability, curiosity, and boldness, uncovering striking overlaps with genes tied to human extraversion and risk-taking.",
+  "published": "2026-12-18T17:34:36+00:00",
+  "source_feed": "Neuroscience News",
+  "feed_url": "https://neurosciencenews.com/feed/",
+  "category": "Featured, Genetics, Neuroscience, Psychology, animal psychology, brain research, neurobiology, personality, personality traits, University of Arizona",
+  "scraped_at": "2026-12-24T13:04:19.677499+00:00",
+  "spider_name": "rss"
+},
+{
+  "title": "Schwann cells convert mechanical stress from nerve-invading cancer into pain",
+  "link": "https://www.nature.com/articles/s41593-026-02533-4",
+  "summary": "Nature Neuroscience, Published online: 22 December 2026; doi:10.1038/s41593-026-02533-4Invasion of peripheral nerves by pancreatic cancer cells exerts mechanical stress on Schwann cells, triggering the activation of the mechanosensitive channel PIEZO1 and transcriptional reprogramming in mice. The resulting upregulation of Fgf9 promotes paracrine signaling to primary sensory neurons that increases their excitability, contributing to the development and maintenance of chronic pain.",
+  "published": "2026-12-22T00:00:00+00:00",
+  "source_feed": "Nature Neuroscience",
+  "feed_url": "https://www.nature.com/neuro.rss",
+  "category": "research",
+  "scraped_at": "2026-12-24T13:04:20.644829+00:00",
+  "spider_name": "rss"
+},
+{
+  "title": "Schwann cell PIEZO1 mediates pain from tumor perineural invasion through neuronal FGF receptor signaling",
+  "link": "https://www.nature.com/articles/s41593-026-02532-5",
+  "summary": "Nature Neuroscience, Published online: 21 December 2026; doi:10.1038/s41593-026-02532-5Marini et al. show that pancreatic cancer invading nerves activates PIEZO1 in nerve-supporting Schwann cells, triggering FGF9 release and pain signaling. Blocking this pathway reduces pain in mice, suggesting potential targets for pain relief.",
+  "published": "2026-12-21T00:00:00+00:00",
+  "source_feed": "Nature Neuroscience",
+  "feed_url": "https://www.nature.com/neuro.rss",
+  "category": "research",
+  "scraped_at": "2026-12-24T13:04:20.644999+00:00",
+  "spider_name": "rss"
+}
+]
