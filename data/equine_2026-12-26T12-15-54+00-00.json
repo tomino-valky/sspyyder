@@ -1,0 +1,781 @@
+[
+{
+  "pmid": "43242043",
+  "title": "Disrupting Bacteria-Driven Glycolysis-Pyrimidine Hijacking to Sensitize Pancreatic Adenocarcinoma to Chemotherapy.",
+  "authors": [
+    "Yu Fangyi",
+    "Pei Zifan",
+    "Jiang Nan",
+    "Zhang Xiaofen",
+    "Fang Shiji",
+    "Li Longxiao",
+    "Sun Shumin",
+    "Han Zhihui",
+    "Shen Lin",
+    "Tu Jianfei",
+    "Zhao Zhongwei",
+    "Zheng Liyun",
+    "Chen Youdong",
+    "Gong Fei",
+    "Yang Yang",
+    "Shu Gaofeng",
+    "Chen Minjiang",
+    "Cheng Liang",
+    "Ji Jiansong"
+  ],
+  "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+  "pub_date": "2026-12-25",
+  "doi": "10.1002/advs.79374",
+  "abstract": "Intratumoral bacterial colonization has emerged as a critical driver of chemoresistance in pancreatic adenocarcinoma (PAAD), yet the underlying host-microbiota metabolic crosstalk remains poorly understood. Here, we elucidated a novel resistance mechanism wherein Escherichia coli Nissle 1917 (EcN) colonization orchestrated a 'metabolic hijacking' of host cells, shifting central carbon metabolism toward a hyper-glycolytic state that fueled de novo pyrimidine biosynthesis. This hyperactivation of the 'glycolysis-pyrimidine' axis led to an overabundance of endogenous pyrimidines, which competitively compromised the efficacy of first-line gemcitabine (Gem) chemotherapy. To overcome this dual barrier of metabolic antagonism and bacterial drug degradation, we developed a hyaluronic acid-modified zinc gallate nanoparticle (HZGO) for bimetallic therapy. Mechanistically, HZGO acted as a 'one-stone-for-three-birds' platform: gallium ion (Ga3+) served as an iron-mimetic 'Trojan horse' to eradicate intratumoral bacteria and functionally inactivate the iron-dependent enzyme ribonucleotide reductase catalytic subunit M2 (RRM2) to block deoxynucleotide synthesis, while zinc ion (Zn2+) downregulated the expression of glycolytic enzymes to cut off the upstream carbon supply. Concurrently, the released bacterial fragments acted as intrinsic adjuvants that synergized with metal-induced immunoregulation. Consequently, HZGO effectively reversed chemoresistance, synergized with programmed cell death protein 1 (PD-1) blockade to elicit robust systemic immune memory, and significantly suppressed primary tumor growth and bacteria-driven peritoneal metastasis.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43242043/",
+  "scraped_at": "2026-12-26T12:15:55.477736+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43240345",
+  "title": "Problem gambling rates across different gambling formats in a dataset from British Columbia, Canada.",
+  "authors": [
+    "Turner Kyle E",
+    "Murch W Spencer",
+    "Clark Luke"
+  ],
+  "journal": "Addictive behaviors",
+  "pub_date": "2026-12-20",
+  "doi": "10.1016/j.addbeh.2026.108948",
+  "abstract": "Legalized gambling is expanding across Canada with notable differences by province. British Columbia (BC) has maintained monopoly control over land-based and online gambling. Electronic Gaming Machines (EGMs) are restricted to land-based gambling venues; and sports betting has expanded since a 2021 Federal Bill. We sought to examine how engagement in different gambling activities was associated with problem gambling severity in recent dataset from BC. We report exploratory analyses from the BC subsample of the Mental Health Research Canada Poll 22, collected online in November 2024 (total N = 4,552; analytic N = 3,003). We examined the relationships between the frequency of engagement in eight gambling and gambling-like formats, and scores on the Problem Gambling Severity Index (PGSI). Gambling modality preferences (online, offline or mixed), breadth of gambling, and exclusive engagement in each format were also investigated. Negative binomial hurdle regression identified forms of gambling linked to non-zero problem gambling scores (EGMs, sports betting, casino tables games, bingo, loot boxes), and to problem gambling severity among non-zero scorers (EGMs, horse racing, casino tables games, bingo, loot boxes; negative coefficient for lottery). Online engagement, and engagement in multiple formats were also associated with elevated risk for gambling-related problems. In these recent data from BC, EGMs remain strongly associated with problematic gambling, but they were not the only high-risk product identified: casino table games, sports betting, and gambling-like mechanics in video games also warrant closer scrutiny from a public health perspective.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240345/",
+  "scraped_at": "2026-12-26T12:15:55.477962+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43240119",
+  "title": "Effect of fecal moisture content on fecal egg count interpretation in semi-feral Misaki horses.",
+  "authors": [
+    "Taenaka Tomomi",
+    "Akita Masaru",
+    "Mirzad Ahmad Nawid",
+    "Hemmi Koichiro",
+    "Ishigaki Genki",
+    "Inoue Yoichi",
+    "Slivinska Kateryna",
+    "Kobayashi Ikuo"
+  ],
+  "journal": "Veterinary parasitology",
+  "pub_date": "2026-12-22",
+  "doi": "10.1016/j.vetpar.2026.111035",
+  "abstract": "Wet-weight and dry-matter-corrected fecal egg counts (EPG) were compared in 2736 fecal samples from 146 semi-feral Misaki horses to determine whether variation in fecal moisture content influenced the epidemiological interpretation of strongyle-type egg shedding. Wet-weight EPG was treated as the conventional measurement, whereas dry-matter-corrected EPG was used to assess whether adjustment for fecal water content altered individual ranking, group comparisons, and epidemiological interpretation. Fecal moisture content differed significantly among seasons, age groups, and fiscal years. Dry-matter correction substantially increased positive EPG values; however, Wet and Dry EPG were highly correlated despite this variation in fecal moisture. Major epidemiological patterns associated with season, time since recorded anthelmintic treatment, age, sex, and fiscal year were largely preserved after correction. Covariate-adjusted individual rankings were also highly concordant between wet-weight and dry-matter-corrected EPG (Spearman's ρ = 0.988), with a median absolute rank displacement of three positions and 29 of 30 horses in the upper 20% of the wet-weight ranking remaining in the upper 20% after correction. In contrast, adjustment for biological and temporal sampling structure produced substantially larger changes in individual ranking than did dry-matter correction. These findings indicate that dry-matter correction may be useful for standardizing quantitative EPG values when fecal moisture varies, but it did not fundamentally alter the principal epidemiological interpretation of strongyle-type egg shedding in this semi-feral horse population.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240119/",
+  "scraped_at": "2026-12-26T12:15:55.478053+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43238952",
+  "title": "Use of Transcutaneous Electrical Neural Stimulation in Management of Equine Trigeminal-Mediated Head Shaking.",
+  "authors": [
+    "Hyytiäinen Heli K",
+    "McGowan Catherine",
+    "Junnila Jouni J T",
+    "Mykkänen Anna",
+    "Jokinen Tarja"
+  ],
+  "journal": "Methods and protocols",
+  "pub_date": "2026-12-19",
+  "doi": "10.3390/mps9060186",
+  "abstract": "Safe and effective, non-invasive as well as affordable methods are needed to manage the signs of equine trigeminal-mediated head shaking (TMHS). Transcutaneous electrical neural stimulation (TENS) could be such a method. It is being used clinically, but no studies of its applicability have yet been published. Here we present a prospective study utilizing a newly developed protocol for the application of TENS in the management of TMHS. Horses with suspected TMHS will be treated with TENS by the owner for up to two weeks or until signs subside. Electrodes are placed bilaterally at the infraorbital branch of the trigeminal nerve as it exits from the infraorbital foramen, and below the temporomandibular joint, over the facial nerve. Frequency will be set alternating between 2 Hz for 5 s and 80 Hz for 5 s for a total of 25 min, with intensity set based on individual horse tolerance, kept at a comfortable level, increased until a minimal motor response is visible. Outcome will be assessed daily with poll-mounted three-dimensional accelerometer, behavioural score, and owner questionnaire. The owner questionnaire will also include questions regarding the owner's perception of treatment itself. A long-term follow-up will be performed at six months and one year after the treatment period.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43238952/",
+  "scraped_at": "2026-12-26T12:15:55.478130+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43238451",
+  "title": "Cross-Kingdom Interactions: Does Candida Serve as a Trojan Horse for H. pylori?",
+  "authors": [
+    "AlEraky Doaa M",
+    "AlSaleh Abdullah",
+    "Cham Lamin B",
+    "Joji Ronni Mol"
+  ],
+  "journal": "Journal of fungi (Basel, Switzerland)",
+  "pub_date": "2026-11-24",
+  "doi": "10.3390/jof12120882",
+  "abstract": "Candida spp. and H. pylori are well-known pathogens worldwide, with significant implications for human health. Treatment failure with conventional antibiotic therapy and recurrent H. pylori infections are major challenges. The prevalence of C. albicans has been reported to increase in patients with gastric cancer, peptic ulcer, and chronic gastritis, and to be associated with H. pylori. Additionally, C. albicans is closely linked to prolonged gastric disease, as evidenced by longer healing times and persistent clinical symptoms. Growing evidence suggests that Candida may contribute to H. pylori persistence and influence its dissemination and treatment outcomes; however, its clinical significance and therapeutic implications remain uncertain. Proposed mechanisms of cross-kingdom interactions include surface adhesion, co-aggregation, dual-species biofilm formation, and intravacuolar persistence. This review highlights the positive correlation between C. albicans and H. pylori in the progression of gastric diseases, suggesting a synergistic pathogenic mechanism, while emphasizing the host immune response to each pathogen as well as their co-localization and endosymbiosis. Further research is essential to confirm the mechanism of cross-kingdom interaction in vivo, determine its clinical significance, and assess whether synergistic antibacterial and antifungal strategies could improve H. pylori treatment. Understanding this cross-kingdom interaction may improve diagnosis and the use of effective antifungal adjuvant therapy for H. pylori-associated infection.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43238451/",
+  "scraped_at": "2026-12-26T12:15:55.478191+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43237434",
+  "title": "Acute and chronic exposure to increased air quality health index is associated with lung inflammation in horses.",
+  "authors": [
+    "Prisnee Tausha",
+    "Massie Shannon",
+    "Léguillette Renaud"
+  ],
+  "journal": "Journal of veterinary internal medicine",
+  "pub_date": "2026-01-02",
+  "doi": "10.1093/jvimsj/aalag210",
+  "abstract": "Wildfire activity is increasing, raising concerns about respiratory health in horses. The air quality health index (AQHI) assesses health risks in humans, but its relevance to horses remains unclear. Evaluate the effects of acute and chronic exposure to increased AQHI respectively on lung inflammation severity and contribution of AQHI constituents (fine particulate matter [PM2.5], NO2, and O₃) to lung inflammation severity. One hundred five horses presented to a referral practice over 3 years. Exploratory retrospective study: Horses were categorized as normal or as having mild, moderate, or severe inflammation based on bronchoalveolar lavage (BAL) cytology results. Neutrophilic inflammation also was evaluated separately. These findings were compared with air pollutant concentration data (monitoring station within 100 km of horses) across Western Canada. Ordinal regression models were used to test associations between pollutant concentrations and inflammation severity. Each 1 point increase in the maximum AQHI recorded on the BAL sampling day was associated with increased BAL inflammation severity (odds ratio [OR], 1.49; 95% CI, 1.06-2.10; P = .02), and increased BAL neutrophilia (OR, 1.53; 95% CI, 1.13-2.09; P = .01). Each 1 μg/m3 increase in PM2.5 was associated with odds of more severe inflammation (OR, 1.03; 95% CI, 1.00-1.07; P = .03). All but one NO2 variables on the day of BAL as well as 7, 14, 30 and 42 days before BAL were associated with neutrophilic airway inflammation. Short-term and cumulative increased AQHI are associated with severity of lung inflammation in horses.",
+  "keywords": [
+    "Animals",
+    "Horses",
+    "Horse Diseases",
+    "Retrospective Studies",
+    "Pneumonia",
+    "Bronchoalveolar Lavage Fluid",
+    "Female",
+    "Male",
+    "Air Pollutants",
+    "Particulate Matter",
+    "Air Pollution"
+  ],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43237434/",
+  "scraped_at": "2026-12-26T12:15:55.478257+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43236778",
+  "title": "A simple high-confluency serum-free culture protocol for morphological differentiation of C2C12 cells.",
+  "authors": [
+    "Esenkaya Hatice"
+  ],
+  "journal": "Biochemistry and biophysics reports",
+  "pub_date": "2026-09-12",
+  "doi": "10.1016/j.bbrep.2026.102790",
+  "abstract": "The murine C2C12 myoblast cell line is widely used to study skeletal muscle differentiation, regeneration, and disease. Standard protocols induce differentiation by replacing growth medium with low-serum medium containing 2% horse serum (HS). However, HS introduces biological variability, reduces reproducibility, and raises costs, limiting its utility for applications requiring chemically defined conditions. Here, we investigated whether high-confluency C2C12 cultures exhibit morphological features consistent with myogenic differentiation when maintained in plain DMEM without horse serum or commercial supplements. Phase-contrast microscopy revealed progressive elongation, alignment, and multinucleated myotube-like structures, accompanied by an increase in the semi-quantitative fusion index over seven days. These findings provide preliminary morphological evidence that high-confluency C2C12 cultures can undergo differentiation-like changes under serum-free conditions. Because canonical myogenic markers and functional endpoints were not assessed, the findings should be interpreted as a methodological proof-of-concept rather than definitive molecular validation of myogenic differentiation. Our findings provide preliminary evidence that high-confluency C2C12 cultures can develop morphological features consistent with myogenic differentiation under serum-free conditions. Further studies incorporating canonical myogenic markers, functional assays, and direct comparison with conventional 2% HS differentiation are required to establish the biological validity and relative efficiency of this approach.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43236778/",
+  "scraped_at": "2026-12-26T12:15:55.478326+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43234236",
+  "title": "Effect of increasing acid detergent soluble crude protein and acid detergent lignin on equine in vitro hemicellulose and cellulose digestibility at 48 and 72 h within the DaisyII incubator.",
+  "authors": [
+    "Springer R W",
+    "Plowman M R",
+    "Cherry N M",
+    "Muir J P",
+    "Owsley W F",
+    "Wickersham T A",
+    "Jones T N"
+  ],
+  "journal": "Journal of equine veterinary science",
+  "pub_date": "2026-12-23",
+  "doi": "10.1016/j.jevs.2026.106249",
+  "abstract": "The equine hindgut retains herbage for microbial exposure to digest fiber. While acid detergent soluble crude protein (ADSCP) improves fiber digestion in ruminants, it is unknown if ADSCP affects hemicellulose or cellulose digestion in horses compared to acid detergent lignin (ADL). Our objective was to determine if titrating ADSCP-to-hemicellulose ratios increased in vitro hemicellulose digestibility (IVHD) or in vitro cellulose digestibility (IVCD) in horses and if extended incubation time (48 vs 72 h) increases fiber digestibility. Hay mixtures [alfalfa hay (ALF), coastal Bermudagrass hay (CBH), 60-40 ALF-CBH (A60), and 60-40 CBH-ALF (C60)] were formulated to have different ADSCP/hemicellulose. Dried, ground hay mixtures (0.5 g) sealed in F57 filter bags (n = 8/mixture; n = 6/incubation time) were pre-washed with neutral detergent solution and placed in duplicate into 8 jars between 2 DaisyII incubators (48- vs. 72-h incubation; 4 jars/incubator) in a split-split-plot batch-culture design. After incubation, samples were analyzed for residual cell wall composition. Mixture IVHD decreased in ALF versus all other mixtures (P<0.001) and was greatest in CBH (P<0.01). No mixture effect occurred for IVCD (P=0.74). The 72-h incubation did not affect IVHD (P=0.28), but increased IVCD (P<0.001) compared to 48-h. Mixture IVHD was only moderately correlated to ADSCP/hemicellulose (r=-0.57; P<0.01) and ADSCP (r=0.61; P=0.001), but more correlated to the ADL-to-hemicellulose ratio (ADL/hemicellulose; r=-0.88; P<0.001). Overall, increasing ADSCP/hemicellulose did not improve IVHD or IVCD, likely due to increased lignification. However, increased incubation time improved IVCD, indicating an enzymatic lag time required for cellulose degradation in the horse hindgut.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234236/",
+  "scraped_at": "2026-12-26T12:15:55.478382+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43234235",
+  "title": "Biometric discrimination between functional lineages and racing merit classes in the Quarter Horse.",
+  "authors": [
+    "Pereira Guilherme Luís",
+    "Torrecilhas Juliana Akamine",
+    "Baldassini Welder Angelo",
+    "Buzanskas Marcos Eli",
+    "Neto Otávio Rodrigues Machado",
+    "Chardulo Luís Artur Loyola",
+    "Filho José Paes de Oliveira",
+    "Curi Rogério Abdallah"
+  ],
+  "journal": "Journal of equine veterinary science",
+  "pub_date": "2026-12-23",
+  "doi": "10.1016/j.jevs.2026.106246",
+  "abstract": "Racing and cutting Quarter Horses have been bred for different athletic purposes. We examined whether routine biometry distinguishes these groups and racing merit classes. We analyzed 11 traits in 248 racing horses from 14 sites and 64 cutting horses from three other sites. We compared mixed-model contrasts, raw and site-adjusted principal components and sex-specific Elastic Net models evaluated at held-out sites. Racing horses had greater adjusted means for 10 traits after multiple-testing correction. The back-loin contrast was imprecise. Functional-group classification accuracy was 99.1% in females and 97.6% in males. Among 236 racing horses eligible for three classes defined by the highest recorded Speed Index, none of 33 trait contrasts survived correction. Hoof perimeter was 0.73 cm greater in the upper than in the middle class (adjusted P = 0.157). Merit accuracy was 47.2% in females and 50.9% in males versus benchmarks of 42.8% and 54.5%. Routine biometry characterized the sampled functional groups but had limited value for assigning individual horses to racing merit classes.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234235/",
+  "scraped_at": "2026-12-26T12:15:55.478449+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43233604",
+  "title": "Urocortin signaling in equine placenta during ascending and focal mucoid placentitis.",
+  "authors": [
+    "Whitt Barbara Luizi Lage",
+    "Scoggin Kirsten",
+    "Troedsson Mats",
+    "Fernandes Claudia Barbosa",
+    "Boakari Yatta",
+    "El-Sheikh Ali Hossam"
+  ],
+  "journal": "Animal reproduction science",
+  "pub_date": "2026-12-19",
+  "doi": "10.1016/j.anireprosci.2026.108405",
+  "abstract": "Placentitis is a leading cause of abortion and preterm birth in mares. In humans, urocortin 2 (UCN2) and its receptors (corticotropin-releasing hormone receptor 1 and 2 [CRH-R1, CRH-R2], and interleukin-10 receptor subunit beta [IL10RB]) play key roles in parturition and preterm birth, but this pathway has not been investigated in equine placentitis. This study evaluated the expression of urocortins (UCNs) and their receptors at the feto-maternal interface in normal pregnancies, experimentally induced ascending placentitis, and clinical focal mucoid placentitis (FMP). Acute and chronic ascending placentitis were induced by intracervical inoculation of Streptococcus equi subsp. zooepidemicus, and UCN2 expression in the chorioallantois (CA) was assessed by RT-qPCR. RNA sequencing was used to profile UCNs and their receptors in CA, endometrium and myometrium in chronic placentitis, and in CA from FMP lesion and non-lesion regions versus normal postpartum placentas. UCN2 protein was localized by immunohistochemistry. UCN2 mRNA was significantly upregulated in CA in acute and chronic ascending placentitis and FMP. UCN1 and UCN3 were not expressed in any equine CA samples. CRH-R2 was upregulated (P < 0.01) only in CA from FMP lesions compared with controls, while CRH-R1 was not detected in any CA samples. These findings describe, for the first time, UCN2 expression in the equine placenta and its implication in the pathophysiology of equine placentitis. The distinct receptor expression profile, particularly CRH-R2 upregulation in FMP, suggests species-specific pathways and highlights UCN2 and CRH-R2 as potential diagnostic or therapeutic targets for placentitis-induced preterm delivery.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43233604/",
+  "scraped_at": "2026-12-26T12:15:55.478507+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43232608",
+  "title": "An Optimal EEG Channel Selection Framework for Depression Detection.",
+  "authors": [
+    "Liu Jiarong",
+    "Wang Junling",
+    "Cai Ziliang",
+    "Liu Xiaoya",
+    "Liu Shuang"
+  ],
+  "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+  "pub_date": "2026-01-01",
+  "doi": "10.1109/EMBC60369.2026.11836775",
+  "abstract": "EEG-based depression detection is pivotal; however, conventional full-channel assessments often suffer from data redundancy and overfitting, hindering diagnostic performance. To mine optimal channel subsets and enhance recognition accuracy, we proposed a channel selection framework based on an improved Tianji's horse racing optimization (THRO) algorithm. First, we collected EEG data from 45 Major depressive disorder (MDD) patients and 45 healthy controls, extracting aperiodic and periodic features to establish baseline accuracy. Subsequently, the proposed method was employed to search for optimal subject-independent subsets across varying channel counts. Results indicated that our method significantly reduces channel count while maintaining high accuracy, outperforming peer methods. Notably, the 6-channel configuration achieved 87.39%, surpassing the full-channel accuracy of 80.13%. Finally, SHAP analysis highlighted the key channels associated with depression, further validating the effectiveness of the selected subsets in MDD detection. This study offers a novel perspective on MDD detection and lays the foundation for the practical application of wearable EEG devices.",
+  "keywords": [
+    "Humans",
+    "Electroencephalography",
+    "Algorithms",
+    "Major Depressive Disorder",
+    "Female",
+    "Male",
+    "Depression"
+  ],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43232608/",
+  "scraped_at": "2026-12-26T12:15:55.478587+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43231934",
+  "title": "Towards the Definition of A Protocol for the Physiological Characterization of Interactions During Animal-Assisted Intervention Tasks.",
+  "authors": [
+    "Frassineti Lorenzo",
+    "Scopa Chiara",
+    "Galotti Alice",
+    "Vignoli Aglaia",
+    "Anastasi Salvatore",
+    "Baragli Paolo",
+    "Lanata Antonio"
+  ],
+  "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+  "pub_date": "2026-01-01",
+  "doi": "10.1109/EMBC60369.2026.11837299",
+  "abstract": "Animal-assisted interventions (AAIs) are increasingly used in rehabilitation, yet the psychophysiological dynamics between humans and animals during these activities remain poorly understood. The work proposed here investigated, in a pilot study, heart rate variability (HRV) in human-horse dyads during standardized simulated AAI tasks to assess potential comodulation. Fifteen healthy adults and eighteen horses were equipped with wearable textile systems for monitoring electrocardiographic (ECG) signals across a sequence of phases with increasing interaction complexity. HRV features and crossentropy indexes were extracted to characterize both autonomic responses and interspecies coupling. Results show that timeand frequency-domain HRV measures reflected task-dependent autonomic responses. Cross-permutation entropy (XPE) values increased during active phases, indicating divergence in HRV dynamics between humans and horses, whereas cross-fuzzy entropy (XFE) values suggested partial similarity or amplitude synchronization in some tasks. These findings indicate that HRV analysis can capture both individual autonomic responses and interspecies physiological interactions during AAIs. Despite limitations related to sample size and ECG signal quality, the proposed framework demonstrates the feasibility of simultaneous physiological monitoring in AAIs and provides a foundation for future studies in clinical populations to evaluate emotional, cognitive, and welfare outcomes in both humans and animals.",
+  "keywords": [
+    "Animals",
+    "Humans",
+    "Heart Rate",
+    "Horses",
+    "Animal Assisted Therapy",
+    "Electrocardiography",
+    "Female",
+    "Male",
+    "Adult"
+  ],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43231934/",
+  "scraped_at": "2026-12-26T12:15:55.478639+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43230275",
+  "title": "Spuriously Elevated Total Estrogens Due to Immunoassay Interference in a Young Man With Normal Estrogen Fractions.",
+  "authors": [
+    "Farkas Hal",
+    "Leschek Ellen"
+  ],
+  "journal": "Cureus",
+  "pub_date": "2026-11-22",
+  "doi": "10.7759/cureus.120091",
+  "abstract": "During a routine wellness visit, a 19-year-old male complained of fatigue and mood fluctuations and requested hormone testing. Testosterone was normal, but total estrogens by immunoassay were 5987 pmol/L (1631 pg/mL; reference range 206-782 pmol/L (56-213 pg/mL)), approximately eight times the upper limit of normal. He had no signs of excess estrogen, and ultrasounds of the testes and adrenal glands were normal. Total estrogens remained elevated on multiple occasions at the same laboratory over six months. Estrone, estradiol, and estriol, the components of total estrogens (measured by liquid chromatography-tandem mass spectrometry (LC-MS/MS)), were normal. Estradiol, alpha-fetoprotein, and human chorionic gonadotropin, as measured by immunoassay, were normal, localizing the issue to a single immunoassay. The patient received rabies vaccinations and equine rabies immunoglobulin following a dog bite three to four weeks before the first abnormal total estrogen immunoassay result. Both interventions are a recognized source of antibodies that can falsely elevate hormone measurements obtained by immunoassay. The spurious total estrogen elevation in this individual is very likely attributable to antibody-mediated immunoassay interference. When a total analyte and its components are measurable, gross discordance between them and a lack of clinical correlation are suggestive of assay interference.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43230275/",
+  "scraped_at": "2026-12-26T12:15:55.478696+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43229775",
+  "title": "Rethinking ipsilateral common carotid ligation and topical antifungals for guttural pouch mycosis.",
+  "authors": [
+    "Baptiste Keith Edward",
+    "Lepage Olivier M"
+  ],
+  "journal": "Equine veterinary journal",
+  "pub_date": "2026-12-23",
+  "doi": "10.1002/evj.70381",
+  "abstract": "Guttural pouch mycosis (GPM) can cause fatal haemorrhage from arterial erosion or dysphagia from cranial nerve injury. Transarterial occlusion is the accepted treatment for preventing haemorrhage, but ipsilateral common carotid artery (CCA) ligation with topical antifungals has been advocated as a salvage treatment. This narrative review evaluates the haemodynamic and pharmacological rationale using published equine anatomical, physiological and clinical evidence and principles of vascular mechanics. Theoretical models illustrated the effects of persistent arterial pressure and progressive loss of functional wall thickness on internal carotid artery (ICA) wall stress, haemorrhage rate through an arterial defect, and dynamic pressure from retrograde flow at the sigmoid flexure. These models provide mechanistic and order-of-magnitude illustrations, not validated predictions. The available evidence indicates that ipsilateral CCA ligation reverses rather than abolishes flow within the affected ICA and cannot reliably isolate the diseased segment from systemic pressure. After CCA ligation, retrograde ICA flow velocity increased, while pressure distal to isolated ICA ligation was maintained for at least three days through collateral pathways involving the caudal intercarotid artery and cerebral arterial circle. If pressure remains near systemic, calculated wall stress increases inversely with residual functional wall thickness, a small arterial defect can produce life-threatening haemorrhage, and disturbed retrograde flow could add more local dynamic-pressure load at the sigmoid flexure. Consequently, a structurally compromised artery may remain exposed to pressure and disturbed flow despite proximal ligation. Evidence that topical antifungals achieve effective concentrations within deeply invaded vascular or perineural tissues is lacking, while some formulations contain potentially irritant, cytotoxic or neurotoxic excipients. Definitive protection requires permanent exclusion of the diseased segment from antegrade and retrograde supply. If performed, CCA ligation should be regarded only as an emergency temporising measure or bridge to referral for definitive transarterial treatment. Topical antifungal use requires formulation-specific evidence of local safety and efficacy.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43229775/",
+  "scraped_at": "2026-12-26T12:15:55.478749+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43229722",
+  "title": "Fetal morphogenesis of the equine hoof capsule and distal phalanx: New ontogenetic benchmarks.",
+  "authors": [
+    "Filho Mario Kurtz",
+    "Pereira Vitor Pires",
+    "Núñez-Cook Samuel Esteban",
+    "de Almeida da Anunciação Adriana Raquel",
+    "De La Corte Flávio Desessards",
+    "König Horst Erich",
+    "de Morais-Pinto Luciano"
+  ],
+  "journal": "Anatomical record (Hoboken, N.J. : 2007)",
+  "pub_date": "2026-12-22",
+  "doi": "10.1002/ar.70429",
+  "abstract": "Current hypotheses on the development of the hoof capsule and distal phalanx are based on incomplete morphological evidence. Thus, based on the analysis of 76 fetal hooves, this study provided the first detailed chronological characterization of the integumentary and skeletal morphogenesis of the horse's digit throughout a full gestation. The results revealed that the presumptive hoof is recognizable at 36 days, primarily in the forelimbs. Moreover, the bony cap, of intramembranous ossification, assumes its precursor role in the formation of the distal phalanx, acting as a possible inducer of epidermal differentiation of the hoof starting at 50 days of gestation. Endochondral ossification begins in the proximal and distal phalanges at 90 days, extending to the middle phalanx at 150 days and to the distal sesamoid bone in the last 300 days of gestation. Concurrently, the integument specializes in a proximal-distal sequence with the development of the limbic and coronary cushions, the Eponychium ungulae, and, last but not least, the permanent hoof capsule. The critical alignment between the distal phalanx and the hoof wall, essential for podotroclear stability, is completed at 270 days. These findings provide ontogenetic benchmarks with direct implications for the early diagnosis of conditions such as laminitis and podotrochleosis. It is concluded that the architectural arrangement of the hoof is programmed early and in an orderly manner during gestation, through the interaction of genetic and mechanical factors, providing new morphological parameters for the early diagnosis of foot disorders in mature horses.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43229722/",
+  "scraped_at": "2026-12-26T12:15:55.478808+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43229456",
+  "title": "Anatomical, Histological and Histochemical Characterization of the Salivary Glands in the Adult Donkey (Equus asinus).",
+  "authors": [
+    "Akbari Ghasem",
+    "Babaei Mohammad",
+    "Hasanzade Belal",
+    "Shokrollahi Atabak"
+  ],
+  "journal": "Anatomia, histologia, embryologia",
+  "pub_date": "2027-01-01",
+  "doi": "10.1111/ahe.70210",
+  "abstract": "Salivary glands play an important role in the digestive physiology of donkeys, but detailed information on their anatomy, arterial supply, histological organization, and histochemical characteristics is limited. This study aimed to characterize the major and minor salivary glands of the adult donkey (Equus asinus) using gross anatomical, morphometric, vascular, histological, and histochemical approaches. Nine adult male donkeys aged 7-10 years were examined. The animals had previously been purchased for undergraduate anatomy teaching and were not euthanized specifically for this study. Following intracarotid fixation and coloured latex injection, detailed dissection was performed to investigate the gross anatomy, topography, morphometry, and arterial supply of the salivary glands. Tissue samples were examined using haematoxylin and eosin, periodic acid-Schiff (PAS), Alcian blue (AB), and combined AB-PAS staining. The parotid, mandibular, and sublingual glands showed distinct anatomical and arterial patterns. Histologically, the parotid gland was purely serous, the mandibular gland was mixed seromucous, and the sublingual gland was predominantly mucous. The dorsal and ventral buccal, palatine, and Weber's glands were predominantly mucous, whereas von Ebner's glands were exclusively serous. Histochemical reactions demonstrated gland-specific differences in the distribution of neutral and acidic mucosubstances. These findings provide a detailed morphological and histological reference for the salivary glands of the adult donkey and may contribute to comparative anatomical and clinical studies of the asinine and equine oral and salivary systems.",
+  "keywords": [
+    "Animals",
+    "Equidae",
+    "Male",
+    "Salivary Glands",
+    "Parotid Gland"
+  ],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43229456/",
+  "scraped_at": "2026-12-26T12:15:55.478871+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43229173",
+  "title": "Establishment and multi-resolution transcriptomic landscape profiling of diverse equine intestinal organoid models.",
+  "authors": [
+    "Li Yang",
+    "Yan Yuanyuan",
+    "Huang Xin",
+    "Yao Huaibing",
+    "Zhang Yunhang",
+    "Li Shuxian",
+    "Lu Yabin",
+    "Zhu Qidong",
+    "Aiyisirehong Gulinigaer",
+    "Aibaidoula Nuerbiya",
+    "Cui Weidong",
+    "Hou Min"
+  ],
+  "journal": "BMC veterinary research",
+  "pub_date": "2026-10-03",
+  "doi": "10.1186/s12917-026-05986-8",
+  "abstract": "Equine intestinal organoid (EIO) models can recapitulate the in vivo structure and function of the small intestinal epithelium, making them ideal tools for studying the equine intestine. However, the specific marker genes of equine intestinal epithelial cells remain incompletely understood. These issues pose challenges to assessing the differentiation status and functional integrity of the EIO model in practical applications. In the present study, four types of equine intestinal in vitro models were successfully constructed, including conventional undifferentiated 3D EIOs, differentiated 3D EIOs, submerged 2D EIO monolayers, and air-liquid interface (ALI) monolayer models. All models were established using jejunal crypts isolated from three healthy 3-year-old male Yili horses. A total of 54,495 high-quality nuclei obtained from conventional and differentiated 3D EIOs were profiled via single-nucleus RNA sequencing (snRNA-seq). Five major intestinal epithelial cell subtypes were identified, including enterocytes, proliferative crypt cells, SOX9+ crypt cells, goblet cells, and proliferative transit-amplifying (TA)-like cells, with unique equine-specific cell marker expression patterns. Quantitative analysis showed that conventional EIOs consisted of 54.91% enterocytes, 24.72% TA-like cells, 17.54% proliferative crypt cells, and 2.82% SOX9+ crypt cells, with no goblet cell clusters detected under the applied analytical criteria. In contrast, differentiated EIOs exhibited a dominant proportion of enterocytes exceeding 91%, and goblet cells accounted for 2.41%, while the proportions of other epithelial subtypes were significantly decreased. RNA in situ hybridization was performed to verify the spatial localization of subtype-specific marker genes in native equine jejunal tissues. Additionally, bulk RNA sequencing was employed to compare transcriptomic differences between submerged 2D EIO monolayers and ALI models. Transcriptomic results confirmed that compared with traditional submerged monolayers, the ALI culture system retained a higher proportion of crypt cells and effectively promoted the maturation and terminal differentiation of equine intestinal epithelium. This study established and characterized four EIO models via morphological observation, snRNA-seq, and bulk RNA-seq. Rare epithelial subsets were not identified, partly because of the major limitation that snRNA-seq detects only nuclear RNA and interspecies differences in intestinal cell marker genes. These results advance our knowledge of equine intestinal epithelial heterogeneity and supply standardized in vitro models for subsequent veterinary nutrition, pharmacology and intestinal disease research.",
+  "keywords": [
+    "Animals",
+    "Horses",
+    "Organoids",
+    "Male",
+    "Transcriptome",
+    "Gene Expression Profiling",
+    "Intestinal Mucosa",
+    "Cell Differentiation"
+  ],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43229173/",
+  "scraped_at": "2026-12-26T12:15:55.478977+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43227934",
+  "title": "Deeply divergent mammalian mitogenomes from Middle Pleistocene Schöningen.",
+  "authors": [
+    "Weingarten Arianna",
+    "Verheijen Ivo",
+    "Serangeli Jordi",
+    "Fotiadou Charoula M",
+    "Häusler Meret",
+    "Stoessel Alexander",
+    "Conard Nicholas J",
+    "Posth Cosimo"
+  ],
+  "journal": "Current biology : CB",
+  "pub_date": "2026-12-22",
+  "doi": "10.1016/j.cub.2026.11.065",
+  "abstract": "Open-air Middle Pleistocene sites are challenging for ancient DNA (aDNA) preservation, yet recent work at Schöningen recovered mitochondrial DNA (mtDNA) genomes from horse remains.1 Here, we extend the genetic record from locality 13II to four additional mammals: straight-tusked elephant, aurochs, red deer, and roe deer. Situated along a paleolake, locality 13II preserves a rich late Lower Paleolithic assemblage of wooden hunting spears, lithic artifacts, butchered fauna, and more than 20,000 large mammal remains.2,3,4 Using micro-CT-guided petrous bone sampling and workflows optimized for highly degraded DNA, we generated low-coverage nuclear data and six partial to near-complete mitogenomes. Nuclear data were used to identify or support taxonomic assignment and to determine genetic sex, while mtDNA phylogenies revealed deeply divergent maternal lineages across all taxa. The Schöningen straight-tusked elephant falls basal to the Late Pleistocene Neumark-Nord mitogenomes, indicating this clade was present in Europe by the Middle Pleistocene.5,6 Three morphologically indeterminate bovids were identified as aurochs and form a lineage sister to the deeply divergent haplogroup G. Assuming a ∼300,000-year-old (ka) age, Bayesian analysis places the mtDNA most recent common ancestor (MRCA) of aurochs and cattle lineages at ∼440 ka, ∼100 ka earlier than previous estimates.7 The Schöningen red deer extends the ancient mitogenomic record of Cervus elaphus by >200 ka,8 while the roe deer provides the first ancient mtDNA of European Capreolus capreolus.9 Together, these findings establish Schöningen as a cross-taxon genomic archive of Middle Pleistocene Europe and showcase the potential of temperate open-air sites for reconstructing deep-time evolutionary history.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43227934/",
+  "scraped_at": "2026-12-26T12:15:55.479058+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43227879",
+  "title": "Antifungal cleavable conjugates employing cell-penetrating peptides as molecular carriers.",
+  "authors": [
+    "Wichrowska Wiktoria",
+    "Rajput Hira Zahoor",
+    "Skwarecki Andrzej",
+    "Maciejewska Natalia",
+    "Szweda Piotr",
+    "Kozłowska-Tylingo Katarzyna",
+    "Pierański Michał",
+    "Milewski Sławomir"
+  ],
+  "journal": "European journal of medicinal chemistry",
+  "pub_date": "2026-12-21",
+  "doi": "10.1016/j.ejmech.2026.119640",
+  "abstract": "Low molecular weight cell-penetrating peptides (CPPs), namely RVRR, octaarginine (R8) and (KAL)4, were used as molecular carriers for the construction of the Trojan Horse-type conjugates containing an esterase-cleavable trimethyl lock (TML) linker. Rationally designed CPP-incorporating conjugates with 4-cyano-tryptophan were effectively transported and accumulated in cells of the human pathogenic yeasts Candida albicans. The CPP-containing conjugates with 5-fluorocytosine (5-FC) demonstrated antifungal in vitro activity, particularly against C. albicans and Candida glabrata and did not exhibit a hemolytic effect against human red blood cells. The antifungal in vitro activity of some of the CPP:TML:5-FC conjugates was higher than that of the non-conjugated 5-FC. The RVRR:TML:5-FC conjugate demonstrated the highest in vitro selective toxicity, while R8:TML:5-FC exhibited the broadest spectrum of anticandidal activity and was characterized by the lowest MIC values.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43227879/",
+  "scraped_at": "2026-12-26T12:15:55.479125+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43225649",
+  "title": "Case Report: Pulsed radiofrequency treatment for the management of idiopathic trigeminal-mediated headshaking syndrome in a horse.",
+  "authors": [
+    "Amari Martina",
+    "Ravasio Giuliano",
+    "Brioschi Federica Alessandra"
+  ],
+  "journal": "Frontiers in veterinary science",
+  "pub_date": "2026-12-07",
+  "doi": "10.3389/fvets.2026.2010367",
+  "abstract": "Trigeminal-mediated headshaking syndrome (TMHS) is a chronic neuropathic pain condition in horses, likely associated with trigeminal nerve dysfunction and negatively affecting animal welfare Pulsed radiofrequency (PRF) is a minimally invasive neuromodulatory technique used in human medicine as a treatment option for trigeminal neuralgia. This case report describes PRF application to the infraorbital nerves in a 14-year-old Quarter Horse mare diagnosed with severe (grade 3 on the Talbot 0-3 grading scale) idiopathic TMHS. At presentation, the History, Rest, and Exercise Score (HRE-S) was 59% (History, H-S: 100%, Resting R-S: 30%, Exercise, E-S: 47%). The procedure was performed under standing sedation, with retrograde maxillary nerve blocks. An 18-gauge, three-tined, 100-mm radiofrequency needle was inserted into the infraorbital foramen under ultrasound guidance and advanced 9 cm within the infraorbital canal. PRF was delivered to each infraorbital nerve at 42 °C and 50 V for 15 min. Six weeks post-treatment, clinical signs improved to grade 2, with a 47% reduction in HRE-S (31%; H-S: 75%, R-S: 9%, E-S: 8%). Clinical improvement persisted for 12 months. Worsening of clinical sign was observed at 13 months, prompting a second PRF treatment at 16 months (grade 3; HRE-S: 58%, H-S: 100%; R-S: 24%; E-S: 50%). Six weeks after retreatment, the horse improved to grade 1, with a 59% reduction in HRE-S (24%; H-S: 63%, R-S: 0%, E-S: 10%), sustained until 12 months, with the horse resuming its previous level of ridden exercise. No adverse effects were observed. Although clinical sign remission was not achieved, PRF provided substantial and prolonged clinical improvement. These findings suggest that PRF may represent a safe and effective neuromodulatory option for the temporary management of equine TMHS, with potential to improve welfare.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43225649/",
+  "scraped_at": "2026-12-26T12:15:55.479175+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43225410",
+  "title": "Activated umbilical cord blood-derived MSCs with and without HA for equine fetlock and carpal osteoarthritis.",
+  "authors": [
+    "Luque Rodrigo Munevar",
+    "McCorkell Terence Connor",
+    "Mullin Rebecca",
+    "Drescher Kelly",
+    "Koch Thomas Gadegaard",
+    "Alizadeh Amir Hamed",
+    "Beeler-Marfisi Janet",
+    "Russell Keith A",
+    "Roest Pjotr Christiaan",
+    "Mehrpouyan Sahar",
+    "Koenig Judith B"
+  ],
+  "journal": "Frontiers in veterinary science",
+  "pub_date": "2026-12-07",
+  "doi": "10.3389/fvets.2026.2003976",
+  "abstract": "To evaluate the safety and efficacy of intra-articular activated eCB-MSCs, alone or combined with HA, compared with HA alone, in client-owned horses with naturally occurring fetlock or carpal OA. Prospective, randomized, owner-blinded clinical study. Horses were diagnosed by intra-articular analgesia and assessed at baseline and 3 and 6 weeks after treatment with 51 mg (3 mL) HA, 10 million activated eCB-MSCs alone, or 10 million activated eCB-MSCs combined with HA. Joint effusion scores, subjective and objective lameness, and owner-reported return to work were used as outcome measures. Thirty horses completed the study. One horse was withdrawn after septic synovitis, attributed to contamination of the cell batch. Otherwise, mild post-injection reactions were infrequent and similar across groups (HA 1/10, eCB-MSC 2/10, eCB-MSC + HA 1/10; p > 0.9). Lameness assessments did not differ significantly between treatment groups (p > 0.05). Joint effusion decreased within both eCB-MSC groups by week 6 (eCB-MSC -0.75 grades, p = 0.027; eCB-MSC + HA -0.50, p = 0.032) but not HA (0, p = 0.27). Return to work was achieved in 8/10 eCB-MSC, 6/10 eCB-MSC + HA, and 5/10 HA horses, with higher odds of return in eCB-MSC-treated than HA-treated horses (OR 3.72, 95% CI 0.40-53.8; not significant). Small sample size. Intra-articular activated eCB-MSCs appeared clinically feasible in horses with naturally occurring OA, with no serious adverse events attributable to the cells identified in this small cohort. Although no significant between-group differences were detected, the within-group reduction in joint effusion in both eCB-MSC groups and the higher return-to-work rate in the eCB-MSC group support further evaluation in larger, adequately powered trials.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43225410/",
+  "scraped_at": "2026-12-26T12:15:55.479240+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43224853",
+  "title": "Detection of Formestane, 4-Hydroxytestosterone and 6α-Hydroxyandrostenedione in a Female Thoroughbred Racehorse in Chile: Analytical Findings, Origin Hypotheses and Regulatory Collaboration.",
+  "authors": [
+    "Soza-Ossandón Paula",
+    "Cawley Adam",
+    "Batty David",
+    "Wan Terence S M"
+  ],
+  "journal": "Drug testing and analysis",
+  "pub_date": "2026-12-21",
+  "doi": "10.1002/dta.70211",
+  "abstract": "Formestane is a steroidal aromatase inhibitor prohibited at all times in horseracing, with no regulatory threshold, due to its anabolic potential. In 2023, a post-race urine sample collected from a 3-year-old Thoroughbred filly was reported to contain formestane, 4-hydroxytestosterone and 6α-hydroxyandrostenedione by an International Federation of Horseracing Authorities (IFHA) Reference Laboratory. The person responsible (PR) reported administering a commercial supplement, containing dehydroepiandrosterone (DHEA) and pregnenolone, at twice the daily dose recommended by the manufacturer. Subsequently, the defence argued for endogenous production, requesting Isotope Ratio Mass Spectrometry (IRMS) confirmation as required by the World Anti-Doping Agency (WADA). The investigation extended over several months, so the theory of endogenous production and the need to implement IRMS as a confirmatory analysis could be evaluated. Endogenous production was considered unlikely as none of the analytes had been detected in over 5 years of surveillance in the laboratory's routine equine testing. IRMS was considered unreliable in horses because variable dietary intake of C3 and C4 plants alters the carbon isotope ratios (δ13C) of endogenous steroids. Conversion of supplemental DHEA via androstenedione plausibly explained the metabolite profile, although undeclared steroidal ingredients could not be excluded since the product was unavailable for analysis. The adverse analytical finding was upheld. This case illustrates the challenges in equine anti-doping regulation and that the human anti-doping framework cannot be transferred directly to other species. It also highlights the risk of unregulated supplements and the importance of global scientific dialogue in equine anti-doping.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43224853/",
+  "scraped_at": "2026-12-26T12:15:55.479303+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43224641",
+  "title": "\"A Sense of Freedom\": Young Adult Cancer Survivors' Experiences of Equine-Assisted Activities.",
+  "authors": [
+    "Çakmak Betül",
+    "Ün Ali Ekber",
+    "Çetin Sedat",
+    "Kiliçkaya Tuğba",
+    "Temiz Arslan Kübra"
+  ],
+  "journal": "Holistic nursing practice",
+  "pub_date": "2026-12-22",
+  "doi": "10.1097/HNP.0000000000000821",
+  "abstract": "Cancer survivors frequently experience persistent symptoms, treatment-related effects, and psychosocial challenges, including fatigue, depression, and difficulties resuming social and professional roles. This study primarily explored how young adult cancer survivors experienced equine-assisted activities and perceived their contributions to physical, emotional, and psychosocial recovery. As a secondary exploratory aim, preliminary changes in life satisfaction, health literacy, and healthism attitudes were examined. Exploratory quantitative analysis showed a significant within-group increase in total life satisfaction in the intervention group from baseline to postintervention (t = -2.804, P = .026), although no significant intervention effect was demonstrated relative to the control group. Qualitative findings indicated that participants experienced relaxation, empowerment, physical engagement, and freedom and perceived the activities as supportive of coping during postcancer recovery. These preliminary findings highlight the potential relevance of equine-assisted activities as a complementary, multidisciplinary approach within holistic nursing care while supporting further research with larger samples.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43224641/",
+  "scraped_at": "2026-12-26T12:15:55.479365+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43223816",
+  "title": "Approach to the Equine Dermatology Patient.",
+  "authors": [
+    "White Stephen D"
+  ],
+  "journal": "The Veterinary clinics of North America. Equine practice",
+  "pub_date": "2026-12-21",
+  "doi": "10.1016/j.cveq.2026.11.001",
+  "abstract": "Skin disease in an equine (horse, donkey, mule, and hinny) is a common reason for presentation for veterinary services. While there are many causes for dermatologic diseases in equines, an initial approach which includes history and physical examination should aid the clinician in developing differential diagnoses. History should include both the equine as well as the environment, noting any changes in the evolution of the disease. Physical examination should concentrate on the type of lesions and their distribution on the body. Further testing, if needed, may then aid in the final diagnosis(es) and ultimately to a treatment plan.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43223816/",
+  "scraped_at": "2026-12-26T12:15:55.479428+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43223539",
+  "title": "Physiology and regulation of melanotrophs: The forgotten cells of the pituitary.",
+  "authors": [
+    "Smith Isabelle Freya"
+  ],
+  "journal": "Journal of neuroendocrinology",
+  "pub_date": "2026-01-01",
+  "doi": "10.1111/jne.70365",
+  "abstract": "Melanotrophs are the pituitary's 'dark horse' cells, unassuming and recently largely overlooked despite orchestrating sustained, slow adaptive responses. Highly plastic and unique in character, melanotrophs are involved in a multitude of physiological processes, which may be species-specific, and are under neural, hormonal, temporal and environmental influence. Despite being extensively studied between the late 1970s and 2000 with close to 1700 publications examining the function of the pituitary intermediate lobe (IL) and resident melanotroph population, research has since been stunted. This perhaps stems from a sparse melanotroph presence in humans, with functional knowledge of the IL perceived as having little clinical value when compared to other well-defined human pituitary cell types. This paucity of recent study has possibly contributed to an assumption of an oversimplification of regulation, with hypothalamic dopaminergic regulation considered the master melanotroph regulator. Such conjecture of a single regulator of this dynamic cell type responsive to central, peripheral and environmental cues may well be short-sighted and incorrect. Retained expression and response similarities between melanotrophs and stress-axis involved corticotrophs lead us to speculate these IL cells may adopt an important role in the stress response. To date, however, the exact mechanisms underpinning key aspects of their regulation-specifically transcription, secretion and proliferation remain unestablished. Insight into these regulatory interactions will better characterise melanotroph identity and their cellular dynamics in the absence of a clear end-target organ governing their activity.",
+  "keywords": [
+    "Humans",
+    "Animals",
+    "Melanotrophs",
+    "Pituitary Gland",
+    "Pituitary Gland, Intermediate"
+  ],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43223539/",
+  "scraped_at": "2026-12-26T12:15:55.479476+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43223343",
+  "title": "Equine induced pluripotent stem cell-derived mesenchymal stem/stromal cells (iMSCs) present enhanced expansion at late passages compared with bone marrow-derived MSCs.",
+  "authors": [
+    "Serrano Belén",
+    "Bernad Elvira",
+    "Vitoria Arantza",
+    "Fuente Sara",
+    "Romero Antonio",
+    "Vázquez Francisco José",
+    "Zaragoza Pilar",
+    "Rodellar Clementina",
+    "Cequier Alina",
+    "Barrachina Laura"
+  ],
+  "journal": "Veterinary journal (London, England : 1997)",
+  "pub_date": "2026-12-21",
+  "doi": "10.1016/j.tvjl.2026.107010",
+  "abstract": "Equine regenerative medicine would benefit from therapeutic cells with enhanced expansion capacity in vitro. Primary mesenchymal stem/stromal cells (MSCs) present limitations like senescence during expansion, donor-associated heterogeneity and repeated tissue collection. Induced pluripotent stem cells (iPSCs) have emerged as an alternative source of therapeutic cells through the derivation of MSC-like cells (iMSCs). However, iMSC potential advantages for scalable production have not been studied in horses. This study assessed the proliferation, cell cycle kinetics, senescence, necrosis and apoptosis of equine iMSCs (eqiMSCs) compared to equine primary MSCs isolated from bone marrow (eqBM-MSCs). First, culture conditions for eqiMSCs were adjusted by testing different adhesion substrates and growth factor supplementation. Second, eqiMSC and eqBM-MSC proliferation was evaluated by methyl thiazolyl tetrazolium (MTT) assay, while cell cycle, early/late apoptosis and necrosis were analysed by flow cytometry. The expression of genes related to cell cycle regulation, senescence and apoptosis was assessed by RT-qPCR. All assessments were done in early and late passage eqiMSCs/eqBM-MSCs. Gelatine-coating and supplementation with basic fibroblast growth factor enhanced eqiMSC growth. Statistically significant differences between eqiMSCs and eqBM-MSCs were limited, but this exploratory study revealed that late-passage eqiMSCs present higher proliferative and replicative activity, reduced cell death, and a gene expression profile suggestive of distinct regulation of cell cycle and apoptotic pathways. Overall, eqiMSCs may offer advantages over primary MSCs for in vitro expansion. Although adjusting culture conditions may increase costs, obtaining higher cell yields during longer culture periods warrants further exploration of eqiMSCs for scaling up cell production in veterinary medicine.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43223343/",
+  "scraped_at": "2026-12-26T12:15:55.479548+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43223234",
+  "title": "Ciprofloxacin and levofloxacin confer antiviral activity against arboviruses via enhancing RNAi.",
+  "authors": [
+    "Zhang Xuhua",
+    "Lou Jing",
+    "Xiong Xiaobei",
+    "Zhang Jieling",
+    "Wu Di",
+    "Ren Yujie",
+    "Qiu Yang",
+    "Zhou Xi"
+  ],
+  "journal": "Virologica Sinica",
+  "pub_date": "2026-12-21",
+  "doi": "10.1016/j.virs.2026.12.004",
+  "abstract": "RNA interference (RNAi) is a conserved defense against viruses that also operates in mammals, and small molecules that enhance this pathway could be repurposed as broad-spectrum antivirals. The fluoroquinolone antibiotic enoxacin is a known enhancer of RNAi with reported antiviral activity, but it is no longer in clinical use in several countries. We therefore asked whether other marketed fluoroquinolones retain RNAi-dependent antiviral activity. Using Semliki Forest virus (SFV), an alphavirus that is sensitive to RNAi, as the screening virus, we identified five compounds that inhibited viral replication in a dose-dependent manner, and showed that this inhibition was abolished in Dicer-deficient cells. Among these compounds, we focused on ciprofloxacin and levofloxacin, which showed the highest selectivity indices and remain in widespread clinical use, together with enoxacin as the reference compound. All three compounds inhibited five distantly related arboviruses spanning three families, including Venezuelan equine encephalitis virus and chikungunya virus (alphaviruses), Japanese encephalitis virus and dengue virus serotype 2 (flaviviruses), and severe fever with thrombocytopenia syndrome virus (a bunyavirus). Inhibition of each of these viruses was abolished in Dicer-deficient cells. Using RNA silencing reporters and AGO2 RNA immunoprecipitation, we showed that all three compounds enhanced the loading of siRNA into AGO2. In lethal mouse models, ciprofloxacin and levofloxacin substantially improved survival against both SFV and dengue virus infection, with reduced viral burden. Our findings identify marketed fluoroquinolones, particularly ciprofloxacin and levofloxacin, as RNAi-enhancing antivirals with broad-spectrum activity against arboviruses and support their further evaluation as repurposed antivirals against arbovirus infections.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43223234/",
+  "scraped_at": "2026-12-26T12:15:55.479608+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43222332",
+  "title": "Let me be the judge of that: Assessing the interpretation of equine facial expressions with varying degrees of pain-related features in further and higher education students.",
+  "authors": [
+    "Gudden D D M",
+    "van Loon J P A M",
+    "van Weeren P R",
+    "Arndt S S",
+    "Wolframm I A"
+  ],
+  "journal": "PloS one",
+  "pub_date": "2026-12-21",
+  "doi": "10.1371/journal.pone.0364470",
+  "abstract": "The ability of equine students to accurately recognize pain is critical to their future roles as professionals responsible for horse welfare and human safety. Misinterpretation of pain can delay treatment, compromise horse welfare, and increase accident risk. This study examined whether education level influences equine students' ability to assess horses' facial expressions of pain. A total of 125 students from Dutch further (n = 70) and higher (n = 55) equine education programmes rated photographs of 20 horses displaying varying pain-related facial expressions. Ratings of six facial features were compared with scores provided by an ECVAA-boarded veterinary anaesthesiologist, used as an expert reference. Absolute total-score error (ATSE) was analysed using a cumulative-link mixed model. Exact total-score agreement (ETSA), exact feature-level agreement (EFLA), and under- and over-scoring derived from signed error (SE) were analysed using binomial generalized linear mixed models that accounted for repeated ratings by participants and of photographic stimuli. Educational group was not associated with ATSE (p = .277), ETSA (p = .958), or EFLA (p = .962). Raw EFLA varied descriptively between features, with the highest raw exact agreement for ears (94.7%) and the lowest for the upper eyelid (49.5%). Further-education students had higher overall odds of giving lower pain scores than the expert when under-scoring was possible (OR = 1.86, 95% CI [1.42, 2.43]). Higher-education students had higher odds of over-scoring mouth (OR = 2.21, 95% CI [1.55, 3.16]) and nostrils (OR = 2.03, 95% CI [1.43, 2.89]) when over-scoring was possible. ATSE increased with higher total expert-pain scores (OR = 1.70 per one-standard-deviation increase, 95% CI [1.21, 2.38]). These findings show that students assessed some pain-related facial features more consistently than others. Therefore, integrating structured, evidence-based training in the assessment of these features into equine curricula may help develop students' observational skills. This may ultimately support equine welfare and promote safer professional practice.",
+  "keywords": [
+    "Animals",
+    "Horses",
+    "Facial Expression",
+    "Humans",
+    "Pain",
+    "Students",
+    "Female",
+    "Male",
+    "Pain Measurement"
+  ],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43222332/",
+  "scraped_at": "2026-12-26T12:15:55.479660+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43220011",
+  "title": "In Silico Design and Evaluation of a Candidate Multi-Epitope mRNA Vaccine against Eastern Equine Encephalitis Virus.",
+  "authors": [
+    "Qin Rongliu",
+    "Luo Yuying",
+    "Zhou Ziyou",
+    "Xu Yizhong",
+    "Wu Xu",
+    "Hou Yanqun",
+    "Chen Jie",
+    "Zhu Fei",
+    "Pan Pinhua"
+  ],
+  "journal": "Biotechnology journal",
+  "pub_date": "2026-01-01",
+  "doi": "10.1002/biot.70358",
+  "abstract": "Eastern equine encephalitis virus (EEEV) causes severe encephalitis and high mortality, yet no human vaccine is licensed for general use. Here, reverse vaccinology and immunoinformatics were used to design a candidate multi-epitope mRNA vaccine. CTL, HTL, and LBL epitopes were predicted from eight EEEV proteins. Four adjuvant configurations were compared, and the RS09-containing V4 construct was prioritized based on its predicted physicochemical properties. V4 comprised 376 amino acids (40.89 kDa). Selected epitopes showed 91%-100% sequence conservation across 473 unique complete genome sequences representing EEEV, Madariaga virus, and EEEV lineages II-IV, with a mean predicted population coverage of 94.01% across 12 populations. The human codon-optimized tPA-V4 open reading frame was 1179 bp, with a codon adaptation index (CAI) of 0.9553. Molecular docking yielded a HADDOCK score of -415.3 ± 6.5 for the V4-TLR4/MD-2 complex, while MM/PBSA estimated a mean binding free energy of -145.17 ± 9.98 kcal/mol across three independent 100-ns simulations. C-ImmSim predicted humoral and cellular responses following three simulated administrations. Overall, the proposed construct represents a computationally prioritized candidate requiring experimental evaluation of expression, immunogenicity, neutralization, and protection.",
+  "keywords": [
+    "Encephalitis Virus, Eastern Equine",
+    "Animals",
+    "Reverse Vaccinology",
+    "Humans",
+    "Viral Vaccines",
+    "Epitopes",
+    "Immunoinformatics",
+    "Molecular Docking Simulation",
+    "Computer Simulation",
+    "mRNA Vaccines",
+    "Epitopes, T-Lymphocyte"
+  ],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43220011/",
+  "scraped_at": "2026-12-26T12:15:55.479724+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43219683",
+  "title": "Peracetic acid treatment alters bacterial collagenase susceptibility in collagen-based materials.",
+  "authors": [
+    "Nakagawa Kazuya",
+    "Kajiwara Akira",
+    "Nakajima Shihori",
+    "Fukushima Kazunori",
+    "Hironaka Kenta",
+    "Shigeno Koichi",
+    "Hiwatari Ken-Ichiro"
+  ],
+  "journal": "Biomaterials and biosystems",
+  "pub_date": "2026-12-07",
+  "doi": "10.1016/j.bbiosy.2026.100157",
+  "abstract": "Collagen-based extracellular matrix (ECM) scaffolds are widely used in regenerative medicine and implantable medical devices, yet controlling their degradability while maintaining mechanical integrity remains a major challenge. Chemical crosslinking can enhance degradation resistance but may compromise biological performance. We investigated how peracetic acid (PAA) treatment affects bacterial collagenase susceptibility without adding a crosslinking reagent; oxidation itself can produce persistent chemical modifications. Decellularized equine vascular tissues were subjected to oxidative treatment and evaluated for bacterial collagenase-mediated degradation. To examine substrate-dependent responses, purified collagen and gelatin were employed as simplified model systems. PAA treatment suppressed loss of relative mechanical strength during bacterial collagenase exposure in vascular scaffolds, with the response varying across treatment conditions. Amino acid analysis identified progressive methionine oxidation, with methionine sulfone showing the strongest association with degradation resistance. However, mechanistic studies revealed that methionine oxidation alone was insufficient to explain the observed effect. Whereas PAA-treated collagen developed a slowly degrading collagenase-resistant fraction, similarly oxidized gelatin showed no alteration in degradation behavior. Kinetic analysis showed biphasic degradation of the collagen α-chain signal, including a slowly degrading residual fraction. Representative differential scanning calorimetry profiles showed broadly similar global thermal transitions, without resolving local structural changes. These findings support a substrate-dependent effect of PAA-induced oxidation on bacterial collagenase susceptibility. They do not establish a causal role for methionine sulfone or identify the affected step of enzyme action. The results provide a basis for further evaluation of PAA processing, including absolute baseline mechanics, mammalian enzyme susceptibility, cytocompatibility, and remodeling in vivo.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43219683/",
+  "scraped_at": "2026-12-26T12:15:55.479779+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43219619",
+  "title": "Effects of melatonin implantation on antioxidant capacity, luteal development, and reproductive performance following estrus synchronization in Hanshan white cashmere goats during the non-breeding season.",
+  "authors": [
+    "Duan Zengyi",
+    "Liu Menghao",
+    "Li Junjin",
+    "Qi Qi",
+    "Yang Ziyu",
+    "Wang Fengxu",
+    "Qu Tiantian",
+    "Hou Jian"
+  ],
+  "journal": "Veterinary and animal science",
+  "pub_date": "2026-12-09",
+  "doi": "10.1016/j.vas.2026.100981",
+  "abstract": "This study evaluated melatonin (MT) implantation combined with the progesterone (P4)-equine chorionic gonadotropin (eCG) protocol on estrus synchronization and reproduction in Hanshan white cashmere goats during the non-breeding season. In Experiment 1, 142 goats were divided into control and MT groups. Controls received 14-day intravaginal P4 sponges plus eCG injection at sponge removal. The MT group received MT implantation, followed by the same synchronization treatment 5 days later. Estrus was detected with teaser bucks, and estrous goats were artificially inseminated. Blood sampling and ovarian ultrasonography were conducted at estrous onset and day 8 post-estrus. In Experiment 2, 193 goats underwent identical treatments and received timed artificial insemination. MT implantation significantly increased serum estradiol and antioxidant levels at estrus (all P < 0.01), as well as corpus luteum diameter (P < 0.05), serum P4 (P < 0.01) and IGF-1 (P < 0.01) on day 8 post-estrus. The MT group had higher pregnancy and kidding rates than controls whether insemination was performed following detected estrus (P = 0.018 and P = 0.008, respectively; Experiment 1) or by timed artificial insemination without estrous detection (P = 0.011 and P = 0.008, respectively; Experiment 2). In conclusion, a short (5-day) MT implant pretreatment combined with the P₄-eCG protocol improved the pregnancy and kidding rates of Hanshan white cashmere goats during the non-breeding season. However, these preliminary findings require validation in multi-farm trials before broader recommendations can be made.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43219619/",
+  "scraped_at": "2026-12-26T12:15:55.479842+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43218199",
+  "title": "Exploring the anatomy of Criollo horses (Equus ferus caballus): How body morphometry shapes 2D kinematic expression during gaits and maneuvers.",
+  "authors": [
+    "Pizzi Gino Luigi Bonilla Lemos",
+    "Holz Karina",
+    "da Rosa Curcio Bruna",
+    "Previdelli Renato Lopes",
+    "Martins Charles Ferreira",
+    "Blake Roberta"
+  ],
+  "journal": "Anatomical record (Hoboken, N.J. : 2007)",
+  "pub_date": "2026-12-20",
+  "doi": "10.1002/ar.70428",
+  "abstract": "The Criollo breed of horses (Equus ferus caballus) exhibits a distinctive anatomy compared to modern horse breeds, including a stocky body with proportionally larger skulls, sturdy limbs, and back optimized for endurance, stability, and efficient movement rather than speed. In horses, morphometric traits are recognized as determinants of locomotor function; however, their influence on performance remains insufficiently quantified in the Criollo horses. This study evaluated the effects of conformation on kinematics during gaits (walk, trot, canter) and maneuvers (esbarrada and volta-sobre-patas). Thirty-five Criollo horses were morphometrically classified as mediolinear (height: length ratio ≤1.05) or longilinear (>1.05). Two-dimensional high-speed videography was used to record gaits and maneuvers, and later evaluate kinematics. Data distribution was assessed for normality before parametric or nonparametric comparisons (α = 0.05). Longilinear horses exhibited longer strides, faster walking speed, and greater metatarsophalangeal extension at walk than mediolinear horses. At canter, they also exhibited greater scapulohumeral and humeroradioulnar joint movement. In contrast, mediolinear horses displayed greater tarsal motion and fetlock extension at trot, suggesting superior distal limb mobility and support. No morphometric differences were observed during the esbarrada maneuver, although longilinear horses took longer to perform repeated volta-sobre-patas maneuvers. These findings demonstrate that the Criollo's anatomical conformation primarily affects spatial aspects of locomotion, including stride amplitude and joint excursion. The integration of objective morphometric and kinematic analyses may improve performance assessment, support selective breeding programs, and inform discipline-specific training strategies in saddle horses.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43218199/",
+  "scraped_at": "2026-12-26T12:15:55.479944+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43217979",
+  "title": "Characterization of the lipid composition of equine meibum and comparison with sebum.",
+  "authors": [
+    "Keidel Svea",
+    "Schiller Jürgen",
+    "Schneider Marlon R",
+    "Pfannkuche Helga",
+    "Engel Kathrin M"
+  ],
+  "journal": "Experimental eye research",
+  "pub_date": "2026-12-20",
+  "doi": "10.1016/j.exer.2026.111372",
+  "abstract": "Meibomian glands represent specialized sebaceous glands that produce meibum, a lipid-rich secretion essential for tear film stability and ocular surface homeostasis. Although the composition of meibum has been extensively studied in humans and several other species, the lipid composition of equine meibum is, to our best knowledge, unknown. As equine hair-associated sebum has a unique lipid composition, including large-ring lactones arising from very long hydroxy fatty acids by intramolecular condensation, it is of particular interest to investigate the putative presence of lactones in horse meibum. The aim of the present study was to characterize the lipid composition of equine meibum and Meibomian gland tissue and to compare these profiles with hair-associated sebum. Meibomian gland tissue and meibum were obtained from three adult horses. Another three horses were used to collect sebum. Lipids were extracted using a modified Bligh & Dyer-based extraction procedure and analyzed by high-performance thin-layer chromatography combined with electrospray ionization mass spectrometry. Meibum and Meibomian gland tissue showed highly similar lipid profiles, characterized predominantly by cholesterol esters, whereas sebum contained substantially higher proportions of lactones and longer, more saturated fatty acyl chains. These findings demonstrate that equine meibum has a distinct lipid composition, providing a biochemical basis for further studies on the physiological role of the equine Meibomian gland and its potential involvement in ocular surface disease.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43217979/",
+  "scraped_at": "2026-12-26T12:15:55.480009+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43216320",
+  "title": "Hepatic physiological and transcriptomic responses associated with behavioral cold tolerance in greenfin horse-faced filefish (Thamnaconus septentrionalis) during acute cold exposure.",
+  "authors": [
+    "Liu Ying",
+    "Ye Haibin",
+    "Zhao Wenxi",
+    "Wang Yingjun",
+    "Zou Yan",
+    "Wang Jianhui",
+    "Song Aihuan",
+    "Yu Chaoyong"
+  ],
+  "journal": "Journal of thermal biology",
+  "pub_date": "2026-12-17",
+  "doi": "10.1016/j.jtherbio.2026.104647",
+  "abstract": "Low winter temperatures limit the aquaculture of greenfin horse-faced filefish (Thamnaconus septentrionalis), but the physiological and transcriptomic characteristics associated with individual differences in cold tolerance remain unclear. This study compared hepatic physiological and transcriptomic responses between behaviorally cold-tolerant (CT) and cold-sensitive (CS) fish exposed to 9 °C. Survival after rewarming was also assessed. CT fish showed markedly higher survival after rewarming and milder hepatic injury than CS fish. Hepatic lipid peroxidation and glycolytic enzyme activities were lower in CT fish, whereas glutathione peroxidase activity was higher. Serum glucose, triglyceride, and total cholesterol levels were also lower in CT fish. Gene-level transcriptomic differences between the two phenotypes were relatively limited. Gene set enrichment analysis (GSEA) revealed lower enrichment of glycolysis/gluconeogenesis, DNA replication, cell-cycle, and ECM-receptor interaction pathways in CT fish. In contrast, pathways related to lipid catabolism, autophagy, and AMPK signaling showed higher enrichment. Exploratory leading-edge genes included lipe, pnpla2, ulk2, and hif1a. These findings suggest that behavioral cold tolerance in T. septentrionalis is associated with reduced hepatic injury, a weaker glycolytic response, and transcriptional changes related to lipid mobilization and cellular maintenance.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43216320/",
+  "scraped_at": "2026-12-26T12:15:55.480067+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43216009",
+  "title": "Genes Associated With Neural Activity Have Significant Associations With Xylazine Pharmacokinetics in Horses.",
+  "authors": [
+    "Bacon Elouise K",
+    "Knych Heather K",
+    "Donnelly Callum G",
+    "Haase Bianca",
+    "Finno Carrie J",
+    "Velie Brandon D"
+  ],
+  "journal": "Journal of veterinary pharmacology and therapeutics",
+  "pub_date": "2026-12-19",
+  "doi": "10.1111/jvp.70127",
+  "abstract": "Xylazine is a cornerstone sedative in equine practice, yet unpredictable responses pose safety and welfare challenges. The genetic basis of this variability remains unknown, limiting progress toward precision dosing. This study aimed to identify candidate genes associated with pharmacokinetic variation in xylazine metabolism. Fifty-nine healthy horses received 0.5 mg/kg intravenous xylazine, and serum xylazine and 4-OH-xylazine concentrations were quantified over 60 min to derive ten pharmacokinetic phenotypes. Whole-genome sequencing data were analysed using genome-wide association (GWA) and copy number variant (CNV) approaches, and subjective sedation scores were evaluated using proportional-odds logistic mixed models. GWA analyses identified six genes surpassing Bonferroni significance, including NEGR1, LOC102150230, and SNCA, each associated with two pharmacokinetic phenotypes. CNV analyses identified 31 additional candidate genes, with 22 linked to more than one phenotype. NEGR1 emerged as a consistent candidate across analytical approaches and has known roles in excitatory signalling and dopaminergic pathways relevant to xylazine's mechanism of action. ABCC12, part of a multidrug-resistance gene family, also showed significant CNV associations. No significant genomic associations were detected for subjective sedation scores. These findings highlight NEGR1 as a strong candidate influencing pharmacokinetic variability and provide a foundation for genomic-informed sedation strategies in equine practice.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43216009/",
+  "scraped_at": "2026-12-26T12:15:55.480120+00:00",
+  "spider_name": "equine"
+}
+]
