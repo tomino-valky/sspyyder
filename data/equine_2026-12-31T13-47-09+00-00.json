@@ -1,0 +1,701 @@
+[
+{
+  "pmid": "43258754",
+  "title": "Long-term reproductive patterns in Misaki mares: A retrospective study of foaling seasonality, age-specific performance, and inter-foaling intervals.",
+  "authors": [
+    "Akita Masaru",
+    "Kobayashi Ikuo"
+  ],
+  "journal": "Journal of equine veterinary science",
+  "pub_date": "2026-12-30",
+  "doi": "10.1016/j.jevs.2026.106258",
+  "abstract": "Long-term individual-based records provide information on reproductive patterns in free-ranging horses. To characterize foaling seasonality, age at first normal foaling, age-specific annual foaling performance, and inter-foaling intervals in Misaki mares. This retrospective observational study examined individual monitoring records from 1987 to 2025. Normal foalings, reproductive onset, annual foaling outcomes, and intervals between consecutive normal foalings were summarized. Among 681 normal foalings with complete dates, 587 (86.2%) occurred from April through June; the median foaling date was May 8. Among 140 mares with an identifiable first normal foaling, the median age was 4 years (mean, 4.46 years; range, 3-9 years). Age-specific analysis comprised 1,418 annual observations from 196 mares, with 599 normal foalings. Relative to mares aged 6-12 years, foaling odds were lower at ages 3-5 years (odds ratio, 0.37; 95% confidence interval, 0.30-0.46) and ≥16 years (0.52; 0.35-0.77). Of 526 consecutive normal-foaling intervals, 49.4% spanned one calendar year and 38.6% spanned two years. Among 494 exact-day intervals retained after excluding one implausibly short interval, the median was 602.5 days (interquartile range, 368.25-744 days). The observed reproductive patterns provide a long-term descriptive baseline for this monitored Misaki horse population.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43258754/",
+  "scraped_at": "2026-12-31T13:47:10.895951+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43258486",
+  "title": "The Confidential Enquiry into Perioperative Equine Fatalities phase 5 (CEPEF5).",
+  "authors": [
+    "Gutiérrez Bautista Álvaro J",
+    "Taylor Polly M",
+    "Redondo José I",
+    "Bettschart-Wolfensberger Regula",
+    "Mark Johnston Gordon",
+    "Gozalo-Marcilla Miguel"
+  ],
+  "journal": "Veterinary anaesthesia and analgesia",
+  "pub_date": "2026-11-12",
+  "doi": "10.1016/j.vaa.2026.101506",
+  "abstract": "",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43258486/",
+  "scraped_at": "2026-12-31T13:47:10.896149+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43258273",
+  "title": "Free-living amoebae as overlooked Trojan horse reservoirs of pathogens in drinking water: Enhanced recovery by an optimized isolation workflow.",
+  "authors": [
+    "Zhang Menglu",
+    "Li Guangyue",
+    "Rao Jinian",
+    "Zheng Yuyi",
+    "Liu Changqing",
+    "Zhang Weifang",
+    "Ye Chengsong"
+  ],
+  "journal": "Water research",
+  "pub_date": "2026-12-28",
+  "doi": "10.1016/j.watres.2026.127616",
+  "abstract": "Biological surveillance of drinking water has largely overlooked free-living amoebae (FLA), yet these protists can act as 'Trojan horses' that internalize pathogens within amoebal cells and, where formed, disinfectant-resistant cysts. However, community profiling of FLA and associated bacteria in tap water does not distinguish intracellular from extracellular bacterial signals. Here, we developed a protocol comprising two steps. We first remove extracellular bacteria chemically (5 mM EDTA + 1 mg/mL lysozyme) without compromising amoebal integrity, then disrupt amoebal cells chemically and mechanically (1% Triton X-100 + aspiration and dispensing) to release membrane-intact intracellular bacteria. The protocol was validated on both a model amoeba (D. discoideum QS9) and mixed FLA from tap water, with key parameters tuned per system. Applied to amoebal fractions from drinking water, metagenomics of the recovered intracellular bacteria revealed Pseudomonadota dominance (75.41-89.53%) and 50 genera containing potentially pathogenic species (14.64-28.17%), including eight genera associated with human disease (e.g., Acinetobacter). Ratios of mean relative abundance between recovered intracellular fractions and paired tap water samples reached 68-fold for Acinetobacter (9/9 pairs) and 53-fold for Ralstonia (8/9 pairs). Legionella was not enriched (0.17-fold), indicating that enrichment in the recovered intracellular community varied among genera. Furthermore, a Risk Index based on virulence weights (RI = ∑aᵢ×vᵢ) ranked the recovered intracellular community above paired tap water in all nine sample pairs, with Acinetobacter and Ralstonia contributing 80.8% of the index. This workflow addresses limitations in recovering intracellular bacteria from amoebae and supports the assessment of potential risks in drinking water.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43258273/",
+  "scraped_at": "2026-12-31T13:47:10.896247+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43256817",
+  "title": "Aryloxazoline Unit as a Ferric Ion-Chelating Moiety in Siderophores: The Coordination Chemistry of Prepseudomonine, Preacinetobactin, and Their Analogs.",
+  "authors": [
+    "Górska Klaudia",
+    "Piasta Karolina",
+    "Mular Andrzej",
+    "Kamińska Karolina",
+    "Palacios Òscar",
+    "Capdevila Mercè",
+    "Wojaczyńska Elżbieta",
+    "Gumienna-Kontecka Elżbieta"
+  ],
+  "journal": "Inorganic chemistry",
+  "pub_date": "2026-12-30",
+  "doi": "10.1021/acs.inorgchem.6c05760",
+  "abstract": "Despite the recurrence of the 2-(2-hydroxyphenyl)- and 2-(2,3-dihydroxyphenyl)oxazoline motifs across microbial siderophores, a coherent thermodynamic description of their Fe(III) complexes is still lacking. Herein, we present the Fe(III) coordination chemistry of preacinetobactin (Acb-Oxa)-a siderophore from the multidrug-resistant pathogen Acinetobacter baumannii-together with the structurally closely related prepseudomonine (Psm-Oxa) and four designed analogs (L1-L4) that pair a phenol- or catechol-oxazoline core with an auxiliary carboxylate or hydroxamate group, analyzing the contribution of each functional group against a common scaffold. Since BauA-mediated iron uptake proceeds through Acb-Oxa, this study targets the Oxa isomers, notwithstanding their isomerization to the isoxazolidinone (Isox) forms at near-neutral pH. Using physicochemical analyses in MeOH/H2O (80:20, w/w), we determined the deprotonation equilibria, complex stoichiometries, pH-dependent speciation, and Fe(III) affinities. At physiological pH, both siderophores form bis-ligand complexes with iron bound through the phenolate-oxazoline-hydroxamate unit. Notably, Acb-Oxa exhibits the highest affinity of the series (pFe = 24.5), exceeding that of the cahuitamycins but remaining below that of anguibactin (Ang), its isomerization-resistant thiazoline counterpart. By placing Acb-Oxa alongside Ang, these structure-property relationships of the iron-chelating unit provide a rational basis for designing aryloxazoline- and arylthiazoline-based \"Trojan horse\" siderophore-antibiotic conjugates targeting A. baumannii.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43256817/",
+  "scraped_at": "2026-12-31T13:47:10.896370+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43255076",
+  "title": "Comparative Efficacy of Short-Term Progestogen-Based Oestrous Synchronization Protocols Using eCG Versus GnRH on Reproductive Performance in Saanen Goats.",
+  "authors": [
+    "Peker Cevdet",
+    "Hassan Mubbashar",
+    "Raza Sanan",
+    "Bozkurt Gökhan",
+    "Erdoğan Güneş"
+  ],
+  "journal": "Veterinary medicine and science",
+  "pub_date": "2027-01-01",
+  "doi": "10.1002/vms3.71397",
+  "abstract": "Oestrous synchronization is a key reproductive management tool in livestock species. Due to ethical, logistical and biological limitations of equine chorionic gonadotropin (eCG), there is growing interest in short-term, eCG-free alternatives in progesterone- or progestogen-based protocols. To compare the efficacy of short-term progestogen-based oestrous synchronization protocols using either eCG or gonadotropin-releasing hormone (GnRH) in multiparous Saanen goats during the breeding season. Fifty-three does were randomly allocated to Group I (GI: n = 18; 5-day intravaginal progestogen plus 600 IU eCG at sponge removal), Group II (GII: n = 20; 5-day progestogen sponge plus 50 µg GnRH at sponge insertion and 56 h after sponge removal) and Group III (GIII: n = 15; control). GI and GII received 75 µg prostaglandin F2α (PGF2α) at sponge removal, while GIII received only PGF2α concurrently. Oestrus was monitored from 12 to 108 h after PGF2α, and does in standing oestrus were mated immediately. Pregnancy was diagnosed via ultrasonography on Day 35 post-mating. The oestrous onset was earlier in GI than in GII (p < 0.001), whereas GIII did not differ from either group. Oestrous rates were comparable among GI (88.89%), GII (85.00%) and GIII (46.67%). Pregnancy rates were similar in GI (77.78%) and GII (80.00%), and both were higher than in GIII (33.33%) (p < 0.05). Litter size was higher in GI (p < 0.001) and GIII (p < 0.05) than in GII, and was similar between GI and GIII. Multiple births were more frequent in GI than in GII (p < 0.001). Conversely, singleton births were more common in GII than in GI (p < 0.001). Given the limitations of eCG, the short-term progestogen plus GnRH protocol may be an alternative for reproductive management in flocks where singleton births are preferred over multiple births.",
+  "keywords": [
+    "Animals",
+    "Estrus Synchronization",
+    "Female",
+    "Goats",
+    "Gonadotropin-Releasing Hormone",
+    "Progestins",
+    "Chorionic Gonadotropin",
+    "Pregnancy"
+  ],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43255076/",
+  "scraped_at": "2026-12-31T13:47:10.896467+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43254082",
+  "title": "Investigation of the Seroprevalence to Sarcocystis neurona, Neospora hughesi and Toxoplasma gondii in Healthy Adult Horses Recently Imported to the United States.",
+  "authors": [
+    "van Harreveld Philip D",
+    "James Kaitlyn",
+    "Craig Bryant",
+    "Pusterla Nicola"
+  ],
+  "journal": "Journal of equine veterinary science",
+  "pub_date": "2026-12-29",
+  "doi": "10.1016/j.jevs.2026.106255",
+  "abstract": "Equine protozoal myeloencephalitis (EPM), most commonly associated with Sarcocystis neurona in the United States, is an important neurologic disease of horses. Because the definitive host for S. neurona is limited to the Americas, horses imported from Europe may represent a population with limited prior exposure and potential susceptibility after arrival in the United States. The objective of this study was to determine seroprevalence of antibodies against Sarcocystis neurona, Neospora hughesi, and Toxoplasma gondii in healthy adult horses recently imported from Europe. Serum samples from 312 horses imported between September 2020 and May 2023 were evaluated using indirect fluorescent antibody testing. Horses were classified as seropositive using established cutoff titers for each organism. The study population ranged from 2 to 26 years of age, with a median age of 7 years, and included horses from 15 European countries. Overall, 45.2% of horses were seropositive for anti-S. neurona antibodies, 68.9% for anti-N. hughesi antibodies, and 83.0% for anti-T. gondii antibodies. Only 8.0% were seronegative for all three organisms, whereas 71.2% were seropositive for two or more organisms and 34.0% for all three. These findings indicate high serologic exposure to N. hughesi and T. gondii among recently imported European horses, with lower apparent seroprevalence to S. neurona. Positive anti-S. neurona results may reflect cross-reactivity with related protozoa rather than true exposure. Serologic results should therefore be interpreted cautiously and should not be used alone to guide treatment decisions in recently imported horses.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43254082/",
+  "scraped_at": "2026-12-31T13:47:10.896612+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43253091",
+  "title": "Protein Ligand Field and Environmental Contributions to Electron Spin Decoherence in Low-Symmetry Ferric Hemes.",
+  "authors": [
+    "Totoiu Christian A",
+    "Paranjothi Cecilia J",
+    "Hadt Ryan G"
+  ],
+  "journal": "Inorganic chemistry",
+  "pub_date": "2026-12-29",
+  "doi": "10.1021/acs.inorgchem.6c04828",
+  "abstract": "Electron spin coherences in paramagnetic molecules have emerged as a promising quantum sensing platform due to their inherent environmental sensitivity. The geometric and electronic structures of molecular quantum bits (qubits) can be synthetically modified to control both coherence properties and compatibility with desired microenvironments. Comparing synthetic and biomolecular qubits offers a route to developing detailed structure-coherence relationships regarding decoherence mechanisms and, thus, potential sensing modalities. Here, we investigated the 10 K decoherence anisotropy of three different low-spin, S = 1/2 Fe(III) systems: horse heart cytochrome c, a bis(imidazole) synthetic porphyrin, and cytochrome c with exogenous imidazole introduced to furnish axial histidine/imidazole ligation. A concave up anisotropy pattern elucidated a hyperfine-dominated decoherence mechanism across the three systems. A previous model for hyperfine-dominated decoherence in axial symmetry was expanded to these low-symmetry, rhombic hemes. Comparisons across the three complexes further revealed ligand-field electronic structure as a key factor for understanding the relative rates of electron spin decoherence in metalloproteins and suggested a tunable balance between prolonging coherence and sensitivity to the surrounding nuclear-spin environment. Finally, this work also provided a path toward the deconvolution of first vs second coordination sphere effects on decoherence.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43253091/",
+  "scraped_at": "2026-12-31T13:47:10.896713+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43252346",
+  "title": "Anti-Müllerian Hormone in Veterinary Science: A Prospective Biomarker for Fertility and Productivity.",
+  "authors": [
+    "Saif Md Abu",
+    "Momen Md Roisul",
+    "Rahman Md Mahbubur",
+    "Islam Md Tanvir",
+    "Hossain Hemayet"
+  ],
+  "journal": "Veterinary medicine and science",
+  "pub_date": "2027-01-01",
+  "doi": "10.1002/vms3.71392",
+  "abstract": "Anti-Müllerian hormone (AMH), a member of the transforming growth factor-β (TGF- β) superfamily, has emerged as a promising endocrine biomarker for evaluating reproductive potential in veterinary species. Produced primarily by granulosa cells of pre-antral and small antral follicles and by foetal Sertoli cells, AMH regulates follicular recruitment, modulates follicle-stimulating hormone responsiveness and reflects the size of the functional ovarian reserve. This review synthesizes and critically evaluates current evidence regarding the physiological regulation of AMH, its molecular signalling through AMHRII-SMAD pathways, and its role in reproductive development, including freemartinism and gonadal differentiation. This review particularly emphasizes the relationship between circulating AMH concentrations, antral follicle count, superovulatory response, embryo yield and fertility outcomes in cattle, as well as emerging applications in small ruminants, equine, feline and canine reproduction. The review also examines the influence of genetic variation, nutrition, metabolic status, heat stress and ovarian pathologies on AMH secretion. Collectively, available evidence indicates that AMH is a relatively stable and repeatable indicator of ovarian reserve and reproductive efficiency, with practical value for donor selection, embryo transfer programs, herd fertility management and diagnosis of reproductive disorders. Overall, AMH represents a robust and clinically valuable biomarker with substantial potential to improve reproductive decision-making in veterinary practice; however, standardized species-specific reference ranges and large-scale validation studies are required before its routine implementation in precision reproductive management.",
+  "keywords": [
+    "Anti-Mullerian Hormone",
+    "Animals",
+    "Biomarkers",
+    "Fertility",
+    "Female",
+    "Reproduction"
+  ],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43252346/",
+  "scraped_at": "2026-12-31T13:47:10.896808+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43251740",
+  "title": "Correction: Mureşan et al. An Outbreak of Equine Herpesvirus-4 in an Ecological Donkey Milk Farm in Romania. Vaccines 2022, 10, 468.",
+  "authors": [
+    "Mureşan Alexandra",
+    "Mureşan Cosmin",
+    "Siteavu Madalina",
+    "Avram Electra",
+    "Bochynska Diana",
+    "Taulescu Marian"
+  ],
+  "journal": "Vaccines",
+  "pub_date": "2026-12-25",
+  "doi": "10.3390/vaccines0004821171",
+  "abstract": "In the original publication [...].",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43251740/",
+  "scraped_at": "2026-12-31T13:47:10.896910+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43251347",
+  "title": "Tabanidae.",
+  "authors": [
+    "Kline Daniel L",
+    "Hogsette Jerome A",
+    "Bowman Adam"
+  ],
+  "journal": "The Veterinary clinics of North America. Food animal practice",
+  "pub_date": "2026-12-28",
+  "doi": "10.1016/j.cvfa.2026.10.001",
+  "abstract": "Tabanidae, commonly known as horse flies and deer flies, are blood-sucking flies that pose a threat to livestock health and welfare. Their host preferences are large mammals, such as cattle, horses, and deer. Only females bite and their persistent, painful biting behavior often results in blood loss (20-200 mg), irritation, stress, and possible mechanical and biological transmission of pathogens. The resulting economic implications are important, encompassing direct losses from decreased animal productivity, and indirect losses associated with veterinary care and pest management interventions. Their life history makes effective population management very difficult.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43251347/",
+  "scraped_at": "2026-12-31T13:47:10.896995+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43250906",
+  "title": "Authenticity and Safety Assessment of Processed Meat Products in Ilam, Iran: Histological, Molecular, Microbiological, and Chemical Analyses.",
+  "authors": [
+    "Bakhtiary Zahra",
+    "Nooraei Aref",
+    "Azizian Hajar",
+    "Ghaderi Hossein",
+    "Aziznia Somayeh",
+    "Fatahi Shahnaz",
+    "Soltani Salman",
+    "Pirani Setayesh",
+    "Mahmoudi Kimia",
+    "Kurd Muhammad"
+  ],
+  "journal": "Journal of food protection",
+  "pub_date": "2026-12-28",
+  "doi": "10.1016/j.jfp.2026.101005",
+  "abstract": "This study assessed compositional authenticity and selected food-safety indicators in 25 processed meat products (sausages and frankfurters) collected in Ilam, Iran, using histological, molecular, microbiological, and chemical methods. Products were randomly selected from those available in 22 retail stores by five investigators; stores were chosen for accessibility and coverage of the main local market, chain stores, and independent local retailers. Histological examination identified non-declared tissue components in all samples; bone and plant tissue were detected in 100% and 96% of samples, respectively. Chicken DNA was detected in all 25 products, including those labeled as red meat, whereas bovine DNA was detected in 6 of 14 red-meat-labeled products (42.9%). Soy DNA was detected in 3 samples (12%), despite the manufacturers' declarations that these products did not contain soybean; equine DNA was not detected. From a microbiological perspective, Escherichia coli was detected in 16 samples (64%), while Salmonella spp. and Staphylococcus aureus were not detected. Residual nitrite exceeded the applicable 120 mg/kg limit in 4 samples (16%); all four were in the 60-80% red-meat category. These findings show that compositional irregularities and food-safety non-compliance can coexist, but microbiological results alone do not establish intentional food fraud. The findings support complementary surveillance approaches to assess product authenticity and safety.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250906/",
+  "scraped_at": "2026-12-31T13:47:10.897082+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43250568",
+  "title": "Effects of capacitive resistive electric transfer therapy in horses with acute lameness associated with metacarpophalangeal osteoarthritis: A preliminary controlled study.",
+  "authors": [
+    "Calle-González Natalie",
+    "Rivero José-Luis L",
+    "Requena Francisco",
+    "Bulnes Fernando",
+    "Argüelles David",
+    "Muñoz Ana"
+  ],
+  "journal": "Research in veterinary science",
+  "pub_date": "2026-12-17",
+  "doi": "10.1016/j.rvsc.2026.106513",
+  "abstract": "Evidence supporting electrophysical therapies for equine osteoarthritis (OA) remains limited, despite OA being a major cause of lameness and reduced athletic performance. To evaluate the effects of 448-kHz capacitive resistive electric transfer (CRET) on lameness, gait symmetry, and joint circumference in horses presenting with acute clinical lameness associated with metacarpophalangeal OA. Twenty horses were randomly allocated to CRET (n = 12) or sham-treated control (CON; n = 8) groups. CRET consisted of 5 min of capacitive and 10 min of resistive therapy, administered three times weekly for 2 weeks. Controls underwent the same procedure with the device switched off. Lameness was scored on a 0-5 scale, gait symmetry was assessed using inertial measurement units, and joint circumference was measured before and after treatment as an indirect indicator of joint effusion or periarticular swelling. Median lameness scores decreased from 3 to 1 in CRET (within-group p < 0.001), but not significantly in CON (2 to 1.5; p = 0.250). The reduction was greater in CRET than CON (between-group p = 0.004). HDmin, representing the difference between successive minimum vertical head positions during contralateral forelimb stance phases, decreased by a median of 8 mm in CRET (within-group p < 0.001) and 1 mm in CON (p = 0.156). The between-group difference in change was significant (p < 0.001). Joint circumference decreased in CRET (median change, -3 cm; within-group p < 0.001), but not in CON (p = 0.250). The between-group comparison was not significant. These preliminary short-term findings suggest potential improvements in lameness and HDmin but do not establish long-term efficacy or disease modification. Further controlled studies in horses with longer follow-up are warranted.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250568/",
+  "scraped_at": "2026-12-31T13:47:10.897172+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43250372",
+  "title": "Age-related changes in testicular structure and compartment-specific GATA4 expression in stallions.",
+  "authors": [
+    "Chumthong Dilaka",
+    "Panyaboriban Saritvich",
+    "Raksaseri Promporn",
+    "Wititkornkul Boontarikaan",
+    "Srisuwatanasagul Kongkiat",
+    "Srisuwatanasagul Sayamon"
+  ],
+  "journal": "Theriogenology",
+  "pub_date": "2026-12-28",
+  "doi": "10.1016/j.theriogenology.2026.118423",
+  "abstract": "Age-related changes in the stallion testis remain incompletely characterized. This study investigated differences in seminiferous tubular morphology, collagen deposition, germ cell-Sertoli cell relationships, and protein gene product 9.5 (PGP9.5), DEAD-box helicase 4 (DDX4), and GATA-binding protein 4 (GATA4) expression among young, adult, and aged stallions. Testicular samples were obtained from 28 stallions classified as young (≤3 years; n = 11), adult (4-10 years; n = 11), or aged (>10 years; n = 6). Histomorphometry, Masson's trichrome staining, immunohistochemistry, and western blotting were performed, with the stallion as the experimental unit. Seminiferous epithelial height increased progressively with age, whereas the number of tubule profiles per unit area decreased. Tubule and lumen diameters and total germ cell profile counts did not differ among groups. Compared with young and adult stallions, aged stallions had fewer GATA4-positive Sertoli cell profiles, a higher germ cell to GATA4-positive Sertoli cell profile ratio, and greater collagen area fraction. Tubular GATA4 immunoreactivity was lower in aged stallions, whereas Leydig cell GATA4 immunoreactivity was highest in adults. PGP9.5 and DDX4 immunoreactivity did not differ among groups. Whole tissue PGP9.5 abundance was greater in aged stallions, while DDX4 and GATA4 abundance remained unchanged. Stallion ageing was therefore characterized predominantly by fibrosis, altered tubular organization, compartment-specific GATA4 expression, and increased whole-tissue PGP9.5 rather than a uniform decline in germ cell markers.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250372/",
+  "scraped_at": "2026-12-31T13:47:10.897279+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43250201",
+  "title": "Correction for Lawson et al., Naturally occurring horse model of miscarriage reveals temporal relationship between chromosomal aberration type and point of lethality.",
+  "authors": [],
+  "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+  "pub_date": "2026-12-28",
+  "doi": "10.1073/pnas.2643289124",
+  "abstract": "",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250201/",
+  "scraped_at": "2026-12-31T13:47:10.897375+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43248332",
+  "title": "Head-and-neck squamous cell carcinoma in cats, dogs, and horses: a comparative review.",
+  "authors": [
+    "Strohmayer Carina",
+    "Brandt Sabine",
+    "Jindra Christoph"
+  ],
+  "journal": "Frontiers in veterinary science",
+  "pub_date": "2026-12-11",
+  "doi": "10.3389/fvets.2026.1991191",
+  "abstract": "Head-and-neck squamous cell carcinoma (HNSCC) is a dreaded malignancy not only in humans, but also in cats, dogs, and horses. The disease is characterized by its multifaceted behavior and its partly divergent characteristics within and between human and animal species. HNSCCs result from a complex interplay between genetic, immunological, and molecular determinants and various exogenous risk factors. This is reflected by the constantly increasing number of published scientific and clinical data, which, however, mostly refer to human HNSCC. This comparative review aims to shed more light on HNSCC in cats, dogs, and horses. It provides updated information on the role of papillomavirus infection in disease, an overview of key molecules driving tumor progression and metastasis, and the impact of the affected tumor site on treatment choice and, therefore, survival in HNSCC-affected cats, dogs, and horses.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248332/",
+  "scraped_at": "2026-12-31T13:47:10.897451+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43248110",
+  "title": "More than domesticated: rethinking horses and their relationship to humans beyond captivity.",
+  "authors": [
+    "Larssen Renate",
+    "Riihonen Veera",
+    "Deininger Konstantin",
+    "Truong Suzanne",
+    "Freebarnett Laura",
+    "Locke Barbara",
+    "Dickel Lisa"
+  ],
+  "journal": "Frontiers in veterinary science",
+  "pub_date": "2026-12-11",
+  "doi": "10.3389/fvets.2026.2051551",
+  "abstract": "The distinction between \"wild\" and \"domesticated\" animals is widely used in animal welfare science and practise, yet the term domestication lacks a consistent definition across and within disciplines. Despite this, the state of \"being domesticated\" is often treated as a stable and innate characteristic of a species that comes with certain pre-conceived ideas about their dependence on human care and suitability to captivity. In this paper, we draw on a combination of ethological, archaeological, and historical evidence to demonstrate that horses (Equus caballus) do not fit neatly into the wild-domesticated dichotomy and draw comparisons to three other species which also challenge rigid categorisations: dogs (Canis familiaris), honey bees (Apis mellifera), and pigs (Sus scrofa). Modern horses have largely retained behaviours adapted to a pre-domestication lifestyle, experience a range of welfare problems in captivity, and can transition successfully between captive and free-ranging states, with many populations thriving without human interference. Therefore, we argue that viewing captive horse-human relationships solely through the lens of domestication risks over-emphasising their dependence on humans as a key component of these relationships, and of horses as a species. This, in turn, risks unconsciously reinforcing a status quo bias in equine welfare research towards optimising existing management systems from a harm mitigation standpoint. Instead of focusing on minimising negative welfare outcomes, we suggest that equine welfare research should increasingly focus on evaluating opportunities for positive welfare outcomes. Following from this, we should focus not only on providing access to basic needs such as the 3Fs (friends, forage, and freedom), but also on creating opportunities for the horses in our care to develop life skills under conditions that afford them greater agency. We outline the impact this would have on both research and practise and briefly discuss the need for a new framework to understand animal-human relationships beyond the wild-domesticated narrative.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248110/",
+  "scraped_at": "2026-12-31T13:47:10.897619+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43246606",
+  "title": "Context-dependent effects of bergamot-derived naringenin and hesperetin phase II metabolites on molecular and morphological markers in C2C12 skeletal muscle cells.",
+  "authors": [
+    "Baron Giovanna",
+    "Capraro Jessica",
+    "Ghidotti Francesca G",
+    "Gado Francesca",
+    "Della Vedova Larissa",
+    "Scarafoni Alessio",
+    "Riso Patrizia",
+    "Perna Simone"
+  ],
+  "journal": "Frontiers in molecular biosciences",
+  "pub_date": "2026-12-11",
+  "doi": "10.3389/fmolb.2026.1930517",
+  "abstract": "Circulating phase II conjugates, rather than parent citrus flavanones, are the forms most likely to reach peripheral tissues in vivo. This exploratory study examined whether a HepG2-derived mixture of naringenin and hesperetin phase II metabolites (NEM) altered molecular and morphological markers in C2C12 cultures. C2C12 myoblasts in differentiation medium containing 1% fetal bovine serum received NEM (0.1 or 1 μg/mL) in basal conditions or during lipopolysaccharide (LPS) or dexamethasone (DEXA) challenge. NEM contained four glucuronides and two sulfates; at 1 μg/mL, their summed concentration was approximately 0.091 µM (41% naringenin glucuronides, 36% hesperetin glucuronides and 23% sulfates, molar basis). MTT reduction after 24 h, phase-contrast morphology and nine protein markers were evaluated. Two independent biological replicates were available per experimental condition. Log2-transformed densitometry was analysed by randomised complete block ANOVA with replicate as a block. DEXA and LPS were analysed in separate two-level challenge models; Benjamini-Hochberg false discovery rate (FDR), partial η2 and model-based geometric mean ratios with 95% confidence intervals were reported. Myogenin (F (2,8) = 22.61, P = 0.0005, q = 0.0046), MyoD (F (2,8) = 9.75, P = 0.0072, q = 0.0323) and TNF-α (F (2,8) = 7.88, P = 0.0129, q = 0.0386) changed over time, indicating temporal regulation, but not complete C2C12 differentiation. In the DEXA model, N-cadherin decreased by 49% (GMR 0.51, 95% CI 0.39-0.67; q = 0.0136), p-ERK1/2/GAPDH by 44% (GMR 0.56, 95% CI 0.41-0.78; q = 0.0285), and TNF-α by 42% (GMR 0.58, 95% CI 0.39-0.86; q = 0.0461). The MyoD decrease did not survive FDR control (q = 0.0965). Under LPS, p-AMPKα/GAPDH decreased by 65% (GMR 0.35, 95% CI 0.19-0.63), but was exploratory after FDR correction (P = 0.0058, q = 0.0520); neither TNF-α nor the IL-8-like signal increased. No statistically detectable NEM main effect or challenge × NEM interaction was found. At the tested exposure, NEM showed no statistically detectable effects. However, two biological replicates per condition yielded wide confidence intervals and low power; thus, the findings neither establish biological equivalence nor exclude moderate effects. Interpretation is further constrained by low conjugate exposure, the mixed matrix, 1% FBS rather than conventional horse-serum differentiation, prolonged challenges and limited molecular endpoints. Future studies should use purified conjugates, a prespecified concentration-response design, conventional differentiation conditions and prospectively powered replication.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43246606/",
+  "scraped_at": "2026-12-31T13:47:10.897725+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43245729",
+  "title": "Epidemiology of race-day spinal fractures among jockeys in professional horse racing in Great Britain and Ireland.",
+  "authors": [
+    "Lucas Daloni",
+    "Cazzola Dario",
+    "McGuigan Polly",
+    "Hill Jerry",
+    "Pugh Jennifer",
+    "Brown Kerry",
+    "Stokes Keith"
+  ],
+  "journal": "BMJ open sport & exercise medicine",
+  "pub_date": "2026-12-23",
+  "doi": "10.1136/bmjsem-2026-003603",
+  "abstract": "To characterise race-day spinal fracture incidence, anatomical distribution, time-loss, burden and delayed diagnosis among jockeys in professional horse racing in Great Britain (GB) and Ireland. A retrospective cohort study used mandatory race-day injury surveillance and clinical records (2015-2022). Consenting jockeys with radiographically confirmed race-day spinal fractures were included. Incidence was calculated per 1000 rides and per 1000 falls; burden as days lost per 1000 rides. A total of 133 cases (GB n=82; Ireland n=51) were included. Incidence was 0.14 per 1000 rides (95% CI 0.12 to 0.17) and 7.77 per 1000 falls (95% CI 6.50 to 9.20). Ireland had higher incidence per ride (IRR 1.76, 95% CI 1.24 to 2.50), with no evidence of a difference per fall (IRR 1.02, 95% CI 0.72 to 1.44). Incidence was higher in Jump than Flat racing per ride (IRR 5.65, 95% CI 3.73 to 8.58), but higher in Flat racing per fall (IRR 4.90, 95% CI 3.23 to 7.43). Among the 117 jockeys with documented return dates, median time-loss was 82 days (IQR 51-118), cumulative time-loss was 12 328 days and 106 (90.6%) had ≥28 days' time-loss. Injury burden was 12.9 days lost per 1000 rides. 14 injuries (10.5%) were career-ending, and 1 was fatal. The thoracic spine accounted for 64.4% of fractures. Delayed diagnosis occurred in 17.3% of cases. Race-day spinal fractures were associated with prolonged time-loss and career-ending outcomes. Delayed diagnosis occurred in almost one in five cases, highlighting the importance of thorough post-fall clinical assessment and appropriate radiological investigation. These findings inform injury prevention, clinical management and policy.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43245729/",
+  "scraped_at": "2026-12-31T13:47:10.897846+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43245604",
+  "title": "Choreoathetosis as an early manifestation of severe Pediatric scorpion envenomation: a case report from the Kurdistan region of Iraq.",
+  "authors": [
+    "Bshara Rafil A",
+    "Ali Halder A",
+    "Bshara Rani",
+    "Salih Muhammad S"
+  ],
+  "journal": "Oxford medical case reports",
+  "pub_date": "2026-12-24",
+  "doi": "10.1093/omcr/omag248",
+  "abstract": "Scorpion envenomation in children can progress rapidly from local symptoms to severe neurotoxicity and autonomic instability. We report a 5-year-old girl from Duhok, Iraq, presenting 30 minutes after a right lateral ankle sting by a dark scorpion presumptively assigned to the genus Androctonus, although specimen damage precluded definitive confirmation. She was alert with profuse sweating, salivation, vomiting, fasciculations, and continuous non-rhythmic distal limb writhing and jerky flexion-extension, consistent with choreoathetosis. During early treatment she developed a generalized tonic-clonic seizure and later opisthotonus with tachycardia and hypertension, indicating severe neurotoxicity and autonomic storm. Multimodal management included two intravenous doses of equine polyvalent antivenom to target circulating venom, intravenous diazepam for seizure termination, oral prazosin for catecholamine-mediated cardiovascular toxicity, analgesia, and a low-dose intravenous midazolam infusion for anxiolysis. Echocardiography showed preserved systolic function and electrocardiography showed sinus tachycardia. Manifestations resolved overnight, and she was discharged at 48 hours after complete recovery.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43245604/",
+  "scraped_at": "2026-12-31T13:47:10.897958+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43245493",
+  "title": "Evaluation of blood biochemical parameters relative to training load in healthy 1-2-year-old Thoroughbreds in Hokkaido, Japan.",
+  "authors": [
+    "Saito Eren",
+    "Endo Yoshiro",
+    "Yoshida Sakura",
+    "Takeyama Akiko",
+    "Sakamoto Mei",
+    "Anzai Mayumi",
+    "Miki Yohei",
+    "Satake Chikara",
+    "Nambo Yasuo"
+  ],
+  "journal": "Journal of equine science",
+  "pub_date": "2026-12-11",
+  "doi": "10.1294/jes.37.99",
+  "abstract": "Equine blood biochemical values are affected by exercise intensity, growth stage, season, and nutritional management. However, previous studies evaluating blood biochemical values relative to training progress during the training period are limited. We aimed to characterize temporal physiological changes in blood biochemical parameters during a 7-month training period in yearling Thoroughbreds (1-2 years old) and to provide longitudinal biochemical data for clinical evaluation and health management. A total of 42 clinically healthy yearlings (20 fillies, 22 colts) at the Hidaka Training and Research Center, Japan Racing Association, were included. Blood samples were collected monthly from October to April as training intensity gradually increased. The following parameters were measured in serum: total protein, albumin, albumin-to-globulin ratio, total bilirubin (T-Bil), aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH), alkaline phosphatase, gamma-glutamyl transferase, creatine phosphokinase (CPK), amylase, lipase, blood urea nitrogen (BUN), creatinine, total cholesterol, triglycerides, sodium, potassium, chloride, calcium, inorganic phosphorus, glucose, total bile acids, and serum amyloid A (SAA). Monthly 2.5th-97.5th percentile ranges were calculated using nonparametric methods, with temporal variability evaluated via the Friedman test and the Bonferroni-corrected Dunn test. Significant temporal variations (P<0.001) were identified in 22 parameters, excluding SAA and amylase. T-Bil, BUN, and LDH consistently deviated from conventional reference values across all collection months. Furthermore, variability in muscle-related enzymes (AST, ALT, LDH, and CPK) increased during the later phase of training (March-April). These variations likely reflect physiological adaptations to increasing training intensities, growth, and seasonal factors. These findings can improve clinical interpretation for young horses in training.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43245493/",
+  "scraped_at": "2026-12-31T13:47:10.898055+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43245483",
+  "title": "Temporal hematological and biochemical responses to standardized exercise in Quarter Horses treated with homeopathic formulations.",
+  "authors": [
+    "Tosi Robertha Magnago",
+    "Sandini Itacir Eloi",
+    "Falbo Margarete Kimie"
+  ],
+  "journal": "Journal of equine science",
+  "pub_date": "2026-12-11",
+  "doi": "10.1294/jes.37.111",
+  "abstract": "Exercise induces changes in hematological and biochemical parameters in horses, reflecting circulatory, metabolic, and muscular adjustments associated with physical activity. This study aimed to determine whether homeopathic formulations modify the temporal hematological and biochemical responses of Quarter Horses subjected to a standardized exercise protocol. Thirteen Quarter Horses conditioned for roping events underwent a randomized crossover design in which each horse received three treatments: control, Arnica montana 30CH, and Arnica montana 30CH combined with Ruta graveolens 9CH. The animals underwent a standardized 30-min exercise protocol, and blood samples were collected at five time points: T0, 72 hr before exercise; T1, immediately after exercise; T2, 24 hr after exercise; T3, 48 hr after exercise; and T4, 72 hr after exercise. Hematological parameters, fibrinogen, total plasma protein, and serum activities of creatine kinase (CK), aspartate aminotransferase (AST), and lactate dehydrogenase (LDH) were evaluated. Time effects were detected for several hematological and biochemical variables. A treatment effect was detected only for eosinophils, with no significant treatment × time interaction. Overall, the homeopathic formulations did not consistently modify the laboratory responses to exercise under the conditions evaluated.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43245483/",
+  "scraped_at": "2026-12-31T13:47:10.898158+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43245394",
+  "title": "Comparison of a deep learning system, veterinary experts, and horse owners in classifying pain-related facial expressions in horses.",
+  "authors": [
+    "Hüning Kerstin",
+    "Müller Tobias",
+    "Gesell-May Stefan",
+    "Ellwart Florian",
+    "Schoster Angelika",
+    "May Anna"
+  ],
+  "journal": "Journal of veterinary internal medicine",
+  "pub_date": "2026-01-02",
+  "doi": "10.1093/jvimsj/aalag334",
+  "abstract": "Pain assessment in horses remains challenging because pain often is expressed through subtle facial and behavioral changes. Although the Horse Grimace Scale (HGS) is a validated pain assessment tool, it requires training and is subject to interobserver variability. Advances in deep learning offer opportunities for automated pain recognition. Develop and evaluate a deep learning model for expert-derived pain-related facial expression categories informed by the HGS and compare its performance with human observers. Lateral facial images of 510 horses of different breeds and coat colors. In this prospective observational study, facial images were annotated according to the HGS by consensus of 3 veterinarians. A total of 5936 annotated images were used for training. Performance was evaluated using an independent test set of 40 facial images and compared with evaluation by humans. A total of 2191 participants rated the human-AI evaluation set. Veterinarians achieved the highest performance among human observer groups (accuracy 58.4%; weighted κ = 0.572), whereas horse owners, equine professionals, and veterinary professionals performed similarly (accuracy 54.8%-55.0%; weighted κ = 0.515-0.521). The artificial intelligence model achieved the highest performance (accuracy 72.5%; weighted κ = 0.667). Moderate pain was the most difficult category for all groups. Artificial intelligence achieved higher agreement with the reference standard than humans in classification of pain-related facial expression. However, this outcome reflects optimization to expert-derived reference labels rather than clinical judgment. Artificial intelligence-assisted facial-expression analysis may support pain assessment in horses and welfare monitoring.",
+  "keywords": [
+    "Animals",
+    "Horses",
+    "Facial Expression",
+    "Deep Learning",
+    "Humans",
+    "Pain Measurement",
+    "Pain",
+    "Veterinarians",
+    "Prospective Studies",
+    "Observer Variation",
+    "Horse Diseases"
+  ],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43245394/",
+  "scraped_at": "2026-12-31T13:47:10.898250+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43244776",
+  "title": "Successful Digital Replantation 34 Hours After a Farmyard Horse-Bite Amputation: A Case Report.",
+  "authors": [
+    "Karunia Jevin",
+    "Knee Christopha J",
+    "Ledgard James",
+    "Graham David",
+    "Sivakumar Brahman"
+  ],
+  "journal": "Microsurgery",
+  "pub_date": "2026-01-01",
+  "doi": "10.1002/micr.70395",
+  "abstract": "Animal-bite amputations present particular challenges for digital replantation, combining soft tissue and vascular injury with polymicrobial contamination. Prolonged ischemia further threatens tissue viability. We report a 27-year-old female who underwent replantation of a completely amputated left ring fingertip (Tamai Zone I) following a farmyard horse bite. The amputated part was refrigerated and transported under cooled conditions but remained grossly contaminated at presentation. Following debridement, end-to-end anastomosis of the central terminal artery restored perfusion to the pulp and nailbed 34 hours after injury. Venous outflow was managed with medicinal leeches and heparin-assisted chemical leeching, alongside antimicrobial treatment. At three-year follow-up, the digit remained viable, with full and symmetrical distal interphalangeal joint motion (0°-65°). The patient reported restored sensation, normal hand function and satisfactory cosmesis, without cold intolerance, and was working full-time in her original occupation. This case demonstrates that successful distal digital replantation can be achieved following a horse-bite amputation despite gross contamination and prolonged ischemia. Level of Evidence: Level V (Therapeutic).",
+  "keywords": [
+    "Humans",
+    "Female",
+    "Replantation",
+    "Animals",
+    "Amputation, Traumatic",
+    "Finger Injuries",
+    "Bites and Stings",
+    "Adult",
+    "Horses",
+    "Debridement",
+    "Time Factors",
+    "Treatment Outcome",
+    "Fingers"
+  ],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43244776/",
+  "scraped_at": "2026-12-31T13:47:10.898372+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43244344",
+  "title": "Structuring and retrieval of veterinary pathology reports using an open-source large language model pipeline.",
+  "authors": [
+    "Orlowska Anna",
+    "Spica Lukasz",
+    "Ressel Lorenzo"
+  ],
+  "journal": "Veterinary pathology",
+  "pub_date": "2026-12-27",
+  "doi": "10.1177/03009858261514072",
+  "abstract": "Veterinary pathology departments manage extensive archives stored in diverse formats across decades; migration to new software is typically time-consuming, costly, and incomplete. We developed an open-source pipeline that uses a locally deployed large language model (LLM) to extract and structure information from heterogeneous archival records. A data set of 28,339 archival pathology cases from a single institution, spanning surgical pathology, immunohistochemistry, postmortem examination, and cytology across canine, feline, equine, and other species, was processed by Llama-3.3-70B, yielding a parseable structured record for 98.95% of cases (28,042 structured cases). In a head-to-head comparison of 4 open-weight models on a 176-case pathologist-validated sample, Qwen3.6-27B gave the highest field-level extraction accuracy (86.5%, vs 67.6% for the Llama baseline). Vector embeddings of the structured output were combined with LLM-based relevance reranking, exposed through a web interface offering natural language search, conversational case querying, and built-in pathology-tailored visual analytics. Query response times ranged from 0.2 seconds for keyword lookups to 97 seconds for LLM-augmented reranking at the depth-250 operating point used for validation. Retrieval was validated against a pathologist-judged reference set of 15 clinically realistic queries grouped by difficulty. The system reached 90.7% precision at the top 10 retrieved cases, compared with 50.0% for vector similarity alone and 44.0% for keyword search (Wilcoxon P < .01); per-tier mean precision was 98% on easy, 82% on medium, and 92% on hard queries. The pipeline is released as open source. The complete pipeline runs on institutional hardware with no data sent to external services.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43244344/",
+  "scraped_at": "2026-12-31T13:47:10.898463+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43243893",
+  "title": "Cytogenic, molecular and endocrine analysis of a donkey with a disorder of sex development managed with gonadotropin-releasing hormone immunocastration.",
+  "authors": [
+    "Armangau M M",
+    "Denys M",
+    "Khemri I",
+    "Buff S",
+    "Chetot T"
+  ],
+  "journal": "Equine veterinary journal",
+  "pub_date": "2026-12-27",
+  "doi": "10.1002/evj.70384",
+  "abstract": "Disorders of sex development (DSD) are recognised causes of reproductive anomalies in equids, yet they remain poorly documented in donkeys. Functional testicular tissue may cause androgen-dependent behaviours, presenting management challenges. To characterise a donkey with DSD using cytogenetic, molecular and endocrine analyses and describe gonadotropin-releasing hormone (GnRH) immunisation, used subsequently as part of clinical management of male-type behaviour. Case report. Physical examination, transrectal and inguinal ultrasonography were used to characterise the case. Peripheral blood was collected for karyotyping and PCR-based molecular sex-marker assessment (SRY and Y-linked amelogenin). Longitudinal endocrine profiling included testosterone, oestradiol, progesterone and anti-Müllerian hormone (AMH). A two-dose GnRH immunisation was administered as part of clinical management. Karyotyping revealed a normal male chromosome complement (2n = 62,XY), with no numerical or detectable structural chromosomal abnormality. PCR confirmed the presence of SRY and Y-linked amelogenin, consistent with a male genotype. The donkey exhibited a predominantly female phenotype with ambiguous genitalia, which became more evident at puberty followed by increased male-typical behaviour. Before immunisation, testosterone was within the range reported for intact male donkeys. Following GnRH vaccination, testosterone and oestradiol decreased markedly, while AMH increased. Gonadal histopathology was not performed, and molecular and cytogenetic characterisation was limited to karyotyping and PCR-based sex-marker analysis; therefore, the underlying molecular mechanism of the DSD could not be determined. Endocrine assessment was limited to discrete time points, and behavioural observations following GnRH immunisation were owner-reported and not objectively quantified. This is the first reported cytogenetically and molecularly confirmed 62,XY SRY-positive DSD in a donkey with longitudinal pubertal hormonal follow-up and behavioural management using GnRH immunisation. The case highlights the value of integrating clinical examination, imaging, cytogenetics, molecular sex-marker assessment and endocrine testing when investigating DSDs in donkeys.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43243893/",
+  "scraped_at": "2026-12-31T13:47:10.898559+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43242708",
+  "title": "Evidence for ZrmA-Dependent Activity of a Simplified Pseudopaline-Aztreonam Conjugate in Pseudomonas aeruginosa.",
+  "authors": [
+    "Messore Antonella",
+    "Michetti Emma",
+    "Scipione Luigi",
+    "Costi Roberta",
+    "Patacchini Elisa",
+    "Secli Valerio",
+    "Pacello Francesca",
+    "Ammendola Serena",
+    "Di Santo Roberto",
+    "Battistoni Andrea"
+  ],
+  "journal": "ACS infectious diseases",
+  "pub_date": "2026-12-26",
+  "doi": "10.1021/acsinfecdis.6c01042",
+  "abstract": "Zinc acquisition is critical for the fitness and virulence of Pseudomonas aeruginosa during infection. Under zinc limitation, P. aeruginosa secretes the zincophore pseudopaline, which is recognized by the TonB-dependent outer membrane receptor ZrmA. Here, we designed a simplified pseudopaline-inspired scaffold based on structural features conserved in opine-type zincophores and conjugated it to aztreonam, generating IDT59X4. Despite substantial simplification of the native pseudopaline scaffold, the resulting conjugate retained ZrmA-dependent antibacterial activity. IDT59X4 inhibited P. aeruginosa under zinc-limited conditions, whereas its activity was markedly reduced in a zrmA mutant and under zinc-replete conditions. These findings provide proof-of-principle that the pseudopaline-ZrmA system can be exploited to confer ZrmA-dependent antibacterial activity to a conjugated antibiotic. They also reveal a notable degree of functional tolerance to substantial structural simplification of the pseudopaline scaffold, indicating that extensive chemical modification can be compatible with ZrmA-dependent activity. This work expands the chemical space accessible for metallophore-based antimicrobial delivery and supports further investigation of the pseudopaline-ZrmA system as a potential entry pathway for targeted antibiotic development against P. aeruginosa.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43242708/",
+  "scraped_at": "2026-12-31T13:47:10.898693+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43242043",
+  "title": "Disrupting Bacteria-Driven Glycolysis-Pyrimidine Hijacking to Sensitize Pancreatic Adenocarcinoma to Chemotherapy.",
+  "authors": [
+    "Yu Fangyi",
+    "Pei Zifan",
+    "Jiang Nan",
+    "Zhang Xiaofen",
+    "Fang Shiji",
+    "Li Longxiao",
+    "Sun Shumin",
+    "Han Zhihui",
+    "Shen Lin",
+    "Tu Jianfei",
+    "Zhao Zhongwei",
+    "Zheng Liyun",
+    "Chen Youdong",
+    "Gong Fei",
+    "Yang Yang",
+    "Shu Gaofeng",
+    "Chen Minjiang",
+    "Cheng Liang",
+    "Ji Jiansong"
+  ],
+  "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+  "pub_date": "2026-12-25",
+  "doi": "10.1002/advs.79374",
+  "abstract": "Intratumoral bacterial colonization has emerged as a critical driver of chemoresistance in pancreatic adenocarcinoma (PAAD), yet the underlying host-microbiota metabolic crosstalk remains poorly understood. Here, we elucidated a novel resistance mechanism wherein Escherichia coli Nissle 1917 (EcN) colonization orchestrated a 'metabolic hijacking' of host cells, shifting central carbon metabolism toward a hyper-glycolytic state that fueled de novo pyrimidine biosynthesis. This hyperactivation of the 'glycolysis-pyrimidine' axis led to an overabundance of endogenous pyrimidines, which competitively compromised the efficacy of first-line gemcitabine (Gem) chemotherapy. To overcome this dual barrier of metabolic antagonism and bacterial drug degradation, we developed a hyaluronic acid-modified zinc gallate nanoparticle (HZGO) for bimetallic therapy. Mechanistically, HZGO acted as a 'one-stone-for-three-birds' platform: gallium ion (Ga3+) served as an iron-mimetic 'Trojan horse' to eradicate intratumoral bacteria and functionally inactivate the iron-dependent enzyme ribonucleotide reductase catalytic subunit M2 (RRM2) to block deoxynucleotide synthesis, while zinc ion (Zn2+) downregulated the expression of glycolytic enzymes to cut off the upstream carbon supply. Concurrently, the released bacterial fragments acted as intrinsic adjuvants that synergized with metal-induced immunoregulation. Consequently, HZGO effectively reversed chemoresistance, synergized with programmed cell death protein 1 (PD-1) blockade to elicit robust systemic immune memory, and significantly suppressed primary tumor growth and bacteria-driven peritoneal metastasis.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43242043/",
+  "scraped_at": "2026-12-31T13:47:10.898786+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43240345",
+  "title": "Problem gambling rates across different gambling formats in a dataset from British Columbia, Canada.",
+  "authors": [
+    "Turner Kyle E",
+    "Murch W Spencer",
+    "Clark Luke"
+  ],
+  "journal": "Addictive behaviors",
+  "pub_date": "2026-12-20",
+  "doi": "10.1016/j.addbeh.2026.108948",
+  "abstract": "Legalized gambling is expanding across Canada with notable differences by province. British Columbia (BC) has maintained monopoly control over land-based and online gambling. Electronic Gaming Machines (EGMs) are restricted to land-based gambling venues; and sports betting has expanded since a 2021 Federal Bill. We sought to examine how engagement in different gambling activities was associated with problem gambling severity in recent dataset from BC. We report exploratory analyses from the BC subsample of the Mental Health Research Canada Poll 22, collected online in November 2024 (total N = 4,552; analytic N = 3,003). We examined the relationships between the frequency of engagement in eight gambling and gambling-like formats, and scores on the Problem Gambling Severity Index (PGSI). Gambling modality preferences (online, offline or mixed), breadth of gambling, and exclusive engagement in each format were also investigated. Negative binomial hurdle regression identified forms of gambling linked to non-zero problem gambling scores (EGMs, sports betting, casino tables games, bingo, loot boxes), and to problem gambling severity among non-zero scorers (EGMs, horse racing, casino tables games, bingo, loot boxes; negative coefficient for lottery). Online engagement, and engagement in multiple formats were also associated with elevated risk for gambling-related problems. In these recent data from BC, EGMs remain strongly associated with problematic gambling, but they were not the only high-risk product identified: casino table games, sports betting, and gambling-like mechanics in video games also warrant closer scrutiny from a public health perspective.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240345/",
+  "scraped_at": "2026-12-31T13:47:10.898882+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43240119",
+  "title": "Effect of fecal moisture content on fecal egg count interpretation in semi-feral Misaki horses.",
+  "authors": [
+    "Taenaka Tomomi",
+    "Akita Masaru",
+    "Mirzad Ahmad Nawid",
+    "Hemmi Koichiro",
+    "Ishigaki Genki",
+    "Inoue Yoichi",
+    "Slivinska Kateryna",
+    "Kobayashi Ikuo"
+  ],
+  "journal": "Veterinary parasitology",
+  "pub_date": "2026-12-22",
+  "doi": "10.1016/j.vetpar.2026.111035",
+  "abstract": "Wet-weight and dry-matter-corrected fecal egg counts (EPG) were compared in 2736 fecal samples from 146 semi-feral Misaki horses to determine whether variation in fecal moisture content influenced the epidemiological interpretation of strongyle-type egg shedding. Wet-weight EPG was treated as the conventional measurement, whereas dry-matter-corrected EPG was used to assess whether adjustment for fecal water content altered individual ranking, group comparisons, and epidemiological interpretation. Fecal moisture content differed significantly among seasons, age groups, and fiscal years. Dry-matter correction substantially increased positive EPG values; however, Wet and Dry EPG were highly correlated despite this variation in fecal moisture. Major epidemiological patterns associated with season, time since recorded anthelmintic treatment, age, sex, and fiscal year were largely preserved after correction. Covariate-adjusted individual rankings were also highly concordant between wet-weight and dry-matter-corrected EPG (Spearman's ρ = 0.988), with a median absolute rank displacement of three positions and 29 of 30 horses in the upper 20% of the wet-weight ranking remaining in the upper 20% after correction. In contrast, adjustment for biological and temporal sampling structure produced substantially larger changes in individual ranking than did dry-matter correction. These findings indicate that dry-matter correction may be useful for standardizing quantitative EPG values when fecal moisture varies, but it did not fundamentally alter the principal epidemiological interpretation of strongyle-type egg shedding in this semi-feral horse population.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240119/",
+  "scraped_at": "2026-12-31T13:47:10.898986+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43238952",
+  "title": "Use of Transcutaneous Electrical Neural Stimulation in Management of Equine Trigeminal-Mediated Head Shaking.",
+  "authors": [
+    "Hyytiäinen Heli K",
+    "McGowan Catherine",
+    "Junnila Jouni J T",
+    "Mykkänen Anna",
+    "Jokinen Tarja"
+  ],
+  "journal": "Methods and protocols",
+  "pub_date": "2026-12-19",
+  "doi": "10.3390/mps9060186",
+  "abstract": "Safe and effective, non-invasive as well as affordable methods are needed to manage the signs of equine trigeminal-mediated head shaking (TMHS). Transcutaneous electrical neural stimulation (TENS) could be such a method. It is being used clinically, but no studies of its applicability have yet been published. Here we present a prospective study utilizing a newly developed protocol for the application of TENS in the management of TMHS. Horses with suspected TMHS will be treated with TENS by the owner for up to two weeks or until signs subside. Electrodes are placed bilaterally at the infraorbital branch of the trigeminal nerve as it exits from the infraorbital foramen, and below the temporomandibular joint, over the facial nerve. Frequency will be set alternating between 2 Hz for 5 s and 80 Hz for 5 s for a total of 25 min, with intensity set based on individual horse tolerance, kept at a comfortable level, increased until a minimal motor response is visible. Outcome will be assessed daily with poll-mounted three-dimensional accelerometer, behavioural score, and owner questionnaire. The owner questionnaire will also include questions regarding the owner's perception of treatment itself. A long-term follow-up will be performed at six months and one year after the treatment period.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43238952/",
+  "scraped_at": "2026-12-31T13:47:10.899088+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43238451",
+  "title": "Cross-Kingdom Interactions: Does Candida Serve as a Trojan Horse for H. pylori?",
+  "authors": [
+    "AlEraky Doaa M",
+    "AlSaleh Abdullah",
+    "Cham Lamin B",
+    "Joji Ronni Mol"
+  ],
+  "journal": "Journal of fungi (Basel, Switzerland)",
+  "pub_date": "2026-11-24",
+  "doi": "10.3390/jof12120882",
+  "abstract": "Candida spp. and H. pylori are well-known pathogens worldwide, with significant implications for human health. Treatment failure with conventional antibiotic therapy and recurrent H. pylori infections are major challenges. The prevalence of C. albicans has been reported to increase in patients with gastric cancer, peptic ulcer, and chronic gastritis, and to be associated with H. pylori. Additionally, C. albicans is closely linked to prolonged gastric disease, as evidenced by longer healing times and persistent clinical symptoms. Growing evidence suggests that Candida may contribute to H. pylori persistence and influence its dissemination and treatment outcomes; however, its clinical significance and therapeutic implications remain uncertain. Proposed mechanisms of cross-kingdom interactions include surface adhesion, co-aggregation, dual-species biofilm formation, and intravacuolar persistence. This review highlights the positive correlation between C. albicans and H. pylori in the progression of gastric diseases, suggesting a synergistic pathogenic mechanism, while emphasizing the host immune response to each pathogen as well as their co-localization and endosymbiosis. Further research is essential to confirm the mechanism of cross-kingdom interaction in vivo, determine its clinical significance, and assess whether synergistic antibacterial and antifungal strategies could improve H. pylori treatment. Understanding this cross-kingdom interaction may improve diagnosis and the use of effective antifungal adjuvant therapy for H. pylori-associated infection.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43238451/",
+  "scraped_at": "2026-12-31T13:47:10.899223+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43237434",
+  "title": "Acute and chronic exposure to increased air quality health index is associated with lung inflammation in horses.",
+  "authors": [
+    "Prisnee Tausha",
+    "Massie Shannon",
+    "Léguillette Renaud"
+  ],
+  "journal": "Journal of veterinary internal medicine",
+  "pub_date": "2026-01-02",
+  "doi": "10.1093/jvimsj/aalag210",
+  "abstract": "Wildfire activity is increasing, raising concerns about respiratory health in horses. The air quality health index (AQHI) assesses health risks in humans, but its relevance to horses remains unclear. Evaluate the effects of acute and chronic exposure to increased AQHI respectively on lung inflammation severity and contribution of AQHI constituents (fine particulate matter [PM2.5], NO2, and O₃) to lung inflammation severity. One hundred five horses presented to a referral practice over 3 years. Exploratory retrospective study: Horses were categorized as normal or as having mild, moderate, or severe inflammation based on bronchoalveolar lavage (BAL) cytology results. Neutrophilic inflammation also was evaluated separately. These findings were compared with air pollutant concentration data (monitoring station within 100 km of horses) across Western Canada. Ordinal regression models were used to test associations between pollutant concentrations and inflammation severity. Each 1 point increase in the maximum AQHI recorded on the BAL sampling day was associated with increased BAL inflammation severity (odds ratio [OR], 1.49; 95% CI, 1.06-2.10; P = .02), and increased BAL neutrophilia (OR, 1.53; 95% CI, 1.13-2.09; P = .01). Each 1 μg/m3 increase in PM2.5 was associated with odds of more severe inflammation (OR, 1.03; 95% CI, 1.00-1.07; P = .03). All but one NO2 variables on the day of BAL as well as 7, 14, 30 and 42 days before BAL were associated with neutrophilic airway inflammation. Short-term and cumulative increased AQHI are associated with severity of lung inflammation in horses.",
+  "keywords": [
+    "Animals",
+    "Horses",
+    "Horse Diseases",
+    "Retrospective Studies",
+    "Pneumonia",
+    "Bronchoalveolar Lavage Fluid",
+    "Female",
+    "Male",
+    "Air Pollutants",
+    "Particulate Matter",
+    "Air Pollution"
+  ],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43237434/",
+  "scraped_at": "2026-12-31T13:47:10.899320+00:00",
+  "spider_name": "equine"
+},
+{
+  "pmid": "43236778",
+  "title": "A simple high-confluency serum-free culture protocol for morphological differentiation of C2C12 cells.",
+  "authors": [
+    "Esenkaya Hatice"
+  ],
+  "journal": "Biochemistry and biophysics reports",
+  "pub_date": "2026-09-12",
+  "doi": "10.1016/j.bbrep.2026.102790",
+  "abstract": "The murine C2C12 myoblast cell line is widely used to study skeletal muscle differentiation, regeneration, and disease. Standard protocols induce differentiation by replacing growth medium with low-serum medium containing 2% horse serum (HS). However, HS introduces biological variability, reduces reproducibility, and raises costs, limiting its utility for applications requiring chemically defined conditions. Here, we investigated whether high-confluency C2C12 cultures exhibit morphological features consistent with myogenic differentiation when maintained in plain DMEM without horse serum or commercial supplements. Phase-contrast microscopy revealed progressive elongation, alignment, and multinucleated myotube-like structures, accompanied by an increase in the semi-quantitative fusion index over seven days. These findings provide preliminary morphological evidence that high-confluency C2C12 cultures can undergo differentiation-like changes under serum-free conditions. Because canonical myogenic markers and functional endpoints were not assessed, the findings should be interpreted as a methodological proof-of-concept rather than definitive molecular validation of myogenic differentiation. Our findings provide preliminary evidence that high-confluency C2C12 cultures can develop morphological features consistent with myogenic differentiation under serum-free conditions. Further studies incorporating canonical myogenic markers, functional assays, and direct comparison with conventional 2% HS differentiation are required to establish the biological validity and relative efficiency of this approach.",
+  "keywords": [],
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43236778/",
+  "scraped_at": "2026-12-31T13:47:10.899425+00:00",
+  "spider_name": "equine"
+}
+]
