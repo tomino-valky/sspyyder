@@ -1,0 +1,57 @@
+[
+{
+  "title": "Confining chaos: 3′UTRs keep intrinsically disordered regions in check",
+  "link": "https://www.nature.com/articles/s41392-026-03162-w",
+  "summary": "",
+  "published": "2026-12-30T00:00:00+00:00",
+  "source_feed": "Nature Biotechnology",
+  "feed_url": "https://www.nature.com/subjects/biotechnology.rss",
+  "category": "research",
+  "scraped_at": "2027-01-02T12:55:28.314615+00:00",
+  "spider_name": "rss"
+},
+{
+  "title": "X-PIE: ensemble modeling of protein interaction heterogeneity from in-cell cross-linking mass spectrometry",
+  "link": "https://www.nature.com/articles/s41592-026-03378-2",
+  "summary": "",
+  "published": "2026-12-29T00:00:00+00:00",
+  "source_feed": "Nature Biotechnology",
+  "feed_url": "https://www.nature.com/subjects/biotechnology.rss",
+  "category": "research",
+  "scraped_at": "2027-01-02T12:55:28.314773+00:00",
+  "spider_name": "rss"
+},
+{
+  "title": "Ceria nanoparticles reverse tau pathology in apolipoprotein E ε4 through mitochondrial redox and phosphatase regulation",
+  "link": "https://www.nature.com/articles/s41392-026-03067-8",
+  "summary": "",
+  "published": "2026-12-29T00:00:00+00:00",
+  "source_feed": "Nature Biotechnology",
+  "feed_url": "https://www.nature.com/subjects/biotechnology.rss",
+  "category": "research",
+  "scraped_at": "2027-01-02T12:55:28.314838+00:00",
+  "spider_name": "rss"
+},
+{
+  "title": "Divergent early tauopathy mechanistic trajectories revealed by distinct FTD-associated MAPT mutations in mice",
+  "link": "https://www.nature.com/articles/s41593-026-02537-0",
+  "summary": "Nature Neuroscience, Published online: 30 December 2026; doi:10.1038/s41593-026-02537-0Frontotemporal dementia-associated tau mutations drive different processes: S305N is associated with tau hyperphosphorylation, cytoskeletal damage and synaptic loss, whereas P301S is associated with tau seeding and chromatin changes, suggesting a basis for tauopathy heterogeneity.",
+  "published": "2026-12-30T00:00:00+00:00",
+  "source_feed": "Nature Neuroscience",
+  "feed_url": "https://www.nature.com/neuro.rss",
+  "category": "research",
+  "scraped_at": "2027-01-02T12:55:31.033877+00:00",
+  "spider_name": "rss"
+},
+{
+  "title": "Tau accumulation in temporal lobe epilepsy related to network changes and memory",
+  "link": "https://www.nature.com/articles/s41593-026-02527-2",
+  "summary": "Nature Neuroscience, Published online: 29 December 2026; doi:10.1038/s41593-026-02527-2Temporal lobe epilepsy has been linked to cognitive decline, but its relationship with tau pathology in the living brain remains unclear. Here, the authors show widespread tau accumulation in patients, linked to brain network organization and poorer memory performance.",
+  "published": "2026-12-29T00:00:00+00:00",
+  "source_feed": "Nature Neuroscience",
+  "feed_url": "https://www.nature.com/neuro.rss",
+  "category": "research",
+  "scraped_at": "2027-01-02T12:55:31.034018+00:00",
+  "spider_name": "rss"
+}
+]
